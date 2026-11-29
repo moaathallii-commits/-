@@ -1,6 +1,6 @@
 {
   "version": "5.0-vip10x-std5x",
-  "updatedAt": "2026-11-29T02:03:56Z",
+  "updatedAt": "2026-11-29T10:20:56Z",
   "personas": {
     "anime_ritaj": {
       "greet": [
@@ -994,7 +994,6 @@
           "text": "بكل سرور، أهلاً بك، نورت الغرفة. كيف يمكنني مساعدتك بذكاء اليوم — شاب هادئ وذكي وتحليلي.",
           "file": "sounds_gemini/anime_ryu_greet_136.wav",
           "mood": "talk",
-          "durationMs": 5970,
           "tier": "vip"
         }
       ],
@@ -1057,7 +1056,6 @@
           "text": "صباح الصفاء والتركيز، بداية هادئة تعني قرارات أذكى، نكمل سوا بكل نشاط.",
           "file": "sounds_gemini/anime_ryu_greetMorning_137.wav",
           "mood": "talk",
-          "durationMs": 7410,
           "tier": "vip"
         }
       ],
@@ -1120,7 +1118,6 @@
           "text": "على عيني، مساء الهدوء والتأمل، نرتب أفكارك وطلباتك بوضوح — شاب هادئ وذكي وتحليلي.",
           "file": "sounds_gemini/anime_ryu_greetEvening_138.wav",
           "mood": "talk",
-          "durationMs": 6490,
           "tier": "vip"
         }
       ],
@@ -1183,7 +1180,6 @@
           "text": "أهلاً بعودتك، يسعدني متابعة مساعدتك بأفضل الخيارات، نكمل سوا بكل نشاط.",
           "file": "sounds_gemini/anime_ryu_welcomeBack_139.wav",
           "mood": "talk",
-          "durationMs": 7370,
           "tier": "vip"
         }
       ],
@@ -1246,7 +1242,6 @@
           "text": "حياك الله، بأفضل حال وهدوء، كيف يومك وكيف أساعدك الآن — شاب هادئ وذكي وتحليلي.",
           "file": "sounds_gemini/anime_ryu_chatGood_140.wav",
           "mood": "talk",
-          "durationMs": 5890,
           "tier": "vip"
         }
       ],
@@ -1309,7 +1304,6 @@
           "text": "العفو، التفكير الهادئ والدقيق دايماً يوصّل للخيار الأفضل، نكمل سوا بكل نشاط.",
           "file": "sounds_gemini/anime_ryu_thanks_141.wav",
           "mood": "talk",
-          "durationMs": 6850,
           "tier": "vip"
         }
       ],
@@ -1372,7 +1366,6 @@
           "text": "أهلاً بك يا غالي، صفاء الذهن والهدوء يسهّلان اختيار الأنسب بلا تردد — شاب هادئ وذكي وتحليلي.",
           "file": "sounds_gemini/anime_ryu_touchHead_142.wav",
           "mood": "talk",
-          "durationMs": 7130,
           "tier": "vip"
         }
       ],
@@ -1435,7 +1428,6 @@
           "text": "نحلل الخيارات المتوفرة بهدوء ونختار الأفضل لك، قول يلي بناسبك.",
           "file": "sounds_gemini/anime_ryu_touchBody_143.wav",
           "mood": "talk",
-          "durationMs": 6650,
           "tier": "vip"
         }
       ],
@@ -1498,7 +1490,6 @@
           "text": "تكرم عينك، قارن بين الكمية والسعر والاحتياج الفعلي قبل تثبيت أي خيار — شاب هادئ وذكي وتحليلي.",
           "file": "sounds_gemini/anime_ryu_tip_144.wav",
           "mood": "talk",
-          "durationMs": 7130,
           "tier": "vip"
         }
       ],
@@ -1561,7 +1552,6 @@
           "text": "سؤال تفكير: بتفضل الخيار الأسرع وقت الضيق ولا الخيار الأوفر على المدى الأطول، قول يلي بناسبك.",
           "file": "sounds_gemini/anime_ryu_challenge_145.wav",
           "mood": "challenge",
-          "durationMs": 8650,
           "tier": "vip"
         }
       ],
@@ -1624,7 +1614,6 @@
           "text": "يا سلام عليك، هذه الأصناف المتوفرة حالياً في الفرع حسب معطيات البحث — شاب هادئ وذكي وتحليلي.",
           "file": "sounds_gemini/anime_ryu_shopBridge_146.wav",
           "mood": "talk",
-          "durationMs": 5810,
           "tier": "vip"
         }
       ],
@@ -1687,7 +1676,6 @@
           "text": "تمت إضافة الصنف بدقة، هل هناك إضافة أخرى، قول يلي بناسبك.",
           "file": "sounds_gemini/anime_ryu_added_147.wav",
           "mood": "talk",
-          "durationMs": 5450,
           "tier": "vip"
         }
       ],
@@ -1750,7 +1738,6 @@
           "text": "أبشر يا غالي، الصنف المطلوب غير متوفر حالياً، وهذا بديل قريب متوفر — شاب هادئ وذكي وتحليلي.",
           "file": "sounds_gemini/anime_ryu_alternative_148.wav",
           "mood": "talk",
-          "durationMs": 6250,
           "tier": "vip"
         }
       ],
@@ -1808,6 +1795,13 @@
           "file": "sounds_gemini/anime_ryu_idleNudge_134.wav",
           "mood": "talk",
           "tier": "vip"
+        },
+        {
+          "text": "إذا كنت تقارن بين خيارات، أخبرني بميزانيتك أو حاجتك لأرتبها لك، قول يلي بناسبك.",
+          "file": "sounds_gemini/anime_ryu_idleNudge_149.wav",
+          "mood": "talk",
+          "durationMs": 7850,
+          "tier": "vip"
         }
       ],
       "farewell": [
@@ -1863,12 +1857,136 @@
           "text": "دمت بخير وصفاء، أنا هنا متى ما احتجت لمشورة أو طلب، نكمل سوا بكل نشاط.",
           "file": "sounds_gemini/anime_ryu_farewell_135.wav",
           "mood": "talk",
-          "durationMs": 7490,
+          "tier": "vip"
+        },
+        {
+          "text": "نورتنا اليوم، دمت بخير وصفاء، أنا هنا متى ما احتجت لمشورة أو طلب — شاب هادئ وذكي وتحليلي.",
+          "file": "sounds_gemini/anime_ryu_farewell_150.wav",
+          "mood": "talk",
+          "durationMs": 7210,
           "tier": "vip"
         }
       ]
     },
-    "anime_zain": {},
+    "anime_zain": {
+      "greet": [
+        {
+          "text": "أهلاً بالبطل! جاهز نبدأ مغامرة اليوم ونشعل الحماس؟",
+          "file": "sounds_gemini/anime_zain_greet_1.wav",
+          "mood": "excited",
+          "durationMs": 4250,
+          "tier": "vip"
+        }
+      ],
+      "greetMorning": [
+        {
+          "text": "صباح الهمة والانطلاق! أبطالنا بيبدأوا يومهم بطاقة وعزيمة!",
+          "file": "sounds_gemini/anime_zain_greetMorning_2.wav",
+          "mood": "excited",
+          "durationMs": 5130,
+          "tier": "vip"
+        }
+      ],
+      "greetEvening": [
+        {
+          "text": "مساء الإنجاز والتركيز! نكمل يومنا بقوة وروقان.",
+          "file": "sounds_gemini/anime_zain_greetEvening_3.wav",
+          "mood": "talk",
+          "durationMs": 4410,
+          "tier": "vip"
+        }
+      ],
+      "welcomeBack": [
+        {
+          "text": "عودة قوية يا بطل! مستعدين لمهمة جديدة اليوم؟",
+          "file": "sounds_gemini/anime_zain_welcomeBack_4.wav",
+          "mood": "excited",
+          "durationMs": 3930,
+          "tier": "vip"
+        }
+      ],
+      "chatGood": [
+        {
+          "text": "طاقتي عالية ومستعد لأي تحدي أو طلب، وأنت كيف همتك؟",
+          "file": "sounds_gemini/anime_zain_chatGood_5.wav",
+          "mood": "excited",
+          "durationMs": 5170,
+          "tier": "vip"
+        }
+      ],
+      "thanks": [
+        {
+          "text": "كفو عليك! الاستمرارية والحماس هم سر كل نجاح.",
+          "file": "sounds_gemini/anime_zain_thanks_6.wav",
+          "mood": "talk",
+          "durationMs": 4370,
+          "tier": "vip"
+        }
+      ],
+      "touchHead": [
+        {
+          "text": "تركيز عالي وعزيمة أبطال! يلا نكمل بقوة!",
+          "file": "sounds_gemini/anime_zain_touchHead_7.wav",
+          "mood": "excited",
+          "durationMs": 4370,
+          "tier": "vip"
+        }
+      ],
+      "touchBody": [
+        {
+          "text": "الجاهزية كاملة! خطوة ورا خطوة بنوصل للي بدنا ياه.",
+          "file": "sounds_gemini/anime_zain_touchBody_8.wav",
+          "mood": "talk",
+          "durationMs": 4330,
+          "tier": "vip"
+        }
+      ],
+      "tip": [
+        {
+          "text": "ابدأ بمهمة صغيرة وخفيفة ورح تلاقي الحماس لحاله انطلق وكمل.",
+          "file": "sounds_gemini/anime_zain_tip_9.wav",
+          "mood": "talk",
+          "durationMs": 5050,
+          "tier": "vip"
+        }
+      ],
+      "challenge": [
+        {
+          "text": "تحدي الأبطال: شو الهدف يلي إذا أنجزته اليوم رح تفخر فيه؟",
+          "file": "sounds_gemini/anime_zain_challenge_10.wav",
+          "mood": "challenge",
+          "durationMs": 4410,
+          "tier": "vip"
+        }
+      ],
+      "shopBridge": [
+        {
+          "text": "هي خيارات الطاقة والنشاط المتوفرة حالياً في متجر معاذ.",
+          "file": "sounds_gemini/anime_zain_shopBridge_11.wav",
+          "mood": "talk",
+          "durationMs": 4570,
+          "tier": "vip"
+        }
+      ],
+      "added": [
+        {
+          "text": "ممتاز يا بطل، تمت الإضافة بنجاح، نكمل المهمة؟",
+          "file": "sounds_gemini/anime_zain_added_12.wav",
+          "mood": "excited",
+          "durationMs": 4290,
+          "tier": "vip"
+        }
+      ],
+      "alternative": [
+        {
+          "text": "هاد الصنف غير متوفر هلق، جرب هالبديل المتوفر وانطلق.",
+          "file": "sounds_gemini/anime_zain_alternative_13.wav",
+          "mood": "talk",
+          "durationMs": 4730,
+          "tier": "vip"
+        }
+      ]
+    },
     "butler_farid": {},
     "coach_sakhr": {},
     "friend_fadi": {},
