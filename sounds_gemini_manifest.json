@@ -1,6 +1,6 @@
 {
   "version": "5.0-vip10x-std5x",
-  "updatedAt": "2026-11-28T20:55:34Z",
+  "updatedAt": "2026-11-29T02:03:56Z",
   "personas": {
     "anime_ritaj": {
       "greet": [
@@ -989,6 +989,13 @@
           "file": "sounds_gemini/anime_ryu_greet_121.wav",
           "mood": "talk",
           "tier": "vip"
+        },
+        {
+          "text": "بكل سرور، أهلاً بك، نورت الغرفة. كيف يمكنني مساعدتك بذكاء اليوم — شاب هادئ وذكي وتحليلي.",
+          "file": "sounds_gemini/anime_ryu_greet_136.wav",
+          "mood": "talk",
+          "durationMs": 5970,
+          "tier": "vip"
         }
       ],
       "greetMorning": [
@@ -1044,6 +1051,13 @@
           "text": "حياك الله، صباح الصفاء والتركيز، بداية هادئة تعني قرارات أذكى — شاب هادئ وذكي وتحليلي.",
           "file": "sounds_gemini/anime_ryu_greetMorning_122.wav",
           "mood": "talk",
+          "tier": "vip"
+        },
+        {
+          "text": "صباح الصفاء والتركيز، بداية هادئة تعني قرارات أذكى، نكمل سوا بكل نشاط.",
+          "file": "sounds_gemini/anime_ryu_greetMorning_137.wav",
+          "mood": "talk",
+          "durationMs": 7410,
           "tier": "vip"
         }
       ],
@@ -1101,6 +1115,13 @@
           "file": "sounds_gemini/anime_ryu_greetEvening_123.wav",
           "mood": "talk",
           "tier": "vip"
+        },
+        {
+          "text": "على عيني، مساء الهدوء والتأمل، نرتب أفكارك وطلباتك بوضوح — شاب هادئ وذكي وتحليلي.",
+          "file": "sounds_gemini/anime_ryu_greetEvening_138.wav",
+          "mood": "talk",
+          "durationMs": 6490,
+          "tier": "vip"
         }
       ],
       "welcomeBack": [
@@ -1156,6 +1177,13 @@
           "text": "أهلاً بك يا غالي، أهلاً بعودتك، يسعدني متابعة مساعدتك بأفضل الخيارات — شاب هادئ وذكي وتحليلي.",
           "file": "sounds_gemini/anime_ryu_welcomeBack_124.wav",
           "mood": "talk",
+          "tier": "vip"
+        },
+        {
+          "text": "أهلاً بعودتك، يسعدني متابعة مساعدتك بأفضل الخيارات، نكمل سوا بكل نشاط.",
+          "file": "sounds_gemini/anime_ryu_welcomeBack_139.wav",
+          "mood": "talk",
+          "durationMs": 7370,
           "tier": "vip"
         }
       ],
@@ -1213,6 +1241,13 @@
           "file": "sounds_gemini/anime_ryu_chatGood_125.wav",
           "mood": "talk",
           "tier": "vip"
+        },
+        {
+          "text": "حياك الله، بأفضل حال وهدوء، كيف يومك وكيف أساعدك الآن — شاب هادئ وذكي وتحليلي.",
+          "file": "sounds_gemini/anime_ryu_chatGood_140.wav",
+          "mood": "talk",
+          "durationMs": 5890,
+          "tier": "vip"
         }
       ],
       "thanks": [
@@ -1268,6 +1303,13 @@
           "text": "تكرم عينك، العفو، التفكير الهادئ والدقيق دايماً يوصّل للخيار الأفضل — شاب هادئ وذكي وتحليلي.",
           "file": "sounds_gemini/anime_ryu_thanks_126.wav",
           "mood": "talk",
+          "tier": "vip"
+        },
+        {
+          "text": "العفو، التفكير الهادئ والدقيق دايماً يوصّل للخيار الأفضل، نكمل سوا بكل نشاط.",
+          "file": "sounds_gemini/anime_ryu_thanks_141.wav",
+          "mood": "talk",
+          "durationMs": 6850,
           "tier": "vip"
         }
       ],
@@ -1325,6 +1367,13 @@
           "file": "sounds_gemini/anime_ryu_touchHead_127.wav",
           "mood": "talk",
           "tier": "vip"
+        },
+        {
+          "text": "أهلاً بك يا غالي، صفاء الذهن والهدوء يسهّلان اختيار الأنسب بلا تردد — شاب هادئ وذكي وتحليلي.",
+          "file": "sounds_gemini/anime_ryu_touchHead_142.wav",
+          "mood": "talk",
+          "durationMs": 7130,
+          "tier": "vip"
         }
       ],
       "touchBody": [
@@ -1380,7 +1429,13 @@
           "text": "يا سلام عليك، نحلل الخيارات المتوفرة بهدوء ونختار الأفضل لك — شاب هادئ وذكي وتحليلي.",
           "file": "sounds_gemini/anime_ryu_touchBody_128.wav",
           "mood": "talk",
-          "durationMs": 6370,
+          "tier": "vip"
+        },
+        {
+          "text": "نحلل الخيارات المتوفرة بهدوء ونختار الأفضل لك، قول يلي بناسبك.",
+          "file": "sounds_gemini/anime_ryu_touchBody_143.wav",
+          "mood": "talk",
+          "durationMs": 6650,
           "tier": "vip"
         }
       ],
@@ -1437,7 +1492,13 @@
           "text": "قارن بين الكمية والسعر والاحتياج الفعلي قبل تثبيت أي خيار، شو حابب نعمل الآن؟",
           "file": "sounds_gemini/anime_ryu_tip_129.wav",
           "mood": "talk",
-          "durationMs": 6610,
+          "tier": "vip"
+        },
+        {
+          "text": "تكرم عينك، قارن بين الكمية والسعر والاحتياج الفعلي قبل تثبيت أي خيار — شاب هادئ وذكي وتحليلي.",
+          "file": "sounds_gemini/anime_ryu_tip_144.wav",
+          "mood": "talk",
+          "durationMs": 7130,
           "tier": "vip"
         }
       ],
@@ -1494,7 +1555,13 @@
           "text": "أبشر يا غالي، سؤال تفكير: بتفضل الخيار الأسرع وقت الضيق ولا الخيار الأوفر على المدى الأطول — شاب هادئ وذكي وتحليلي.",
           "file": "sounds_gemini/anime_ryu_challenge_130.wav",
           "mood": "challenge",
-          "durationMs": 8090,
+          "tier": "vip"
+        },
+        {
+          "text": "سؤال تفكير: بتفضل الخيار الأسرع وقت الضيق ولا الخيار الأوفر على المدى الأطول، قول يلي بناسبك.",
+          "file": "sounds_gemini/anime_ryu_challenge_145.wav",
+          "mood": "challenge",
+          "durationMs": 8650,
           "tier": "vip"
         }
       ],
@@ -1551,7 +1618,13 @@
           "text": "هذه الأصناف المتوفرة حالياً في الفرع حسب معطيات البحث، شو حابب نعمل الآن؟",
           "file": "sounds_gemini/anime_ryu_shopBridge_131.wav",
           "mood": "talk",
-          "durationMs": 6290,
+          "tier": "vip"
+        },
+        {
+          "text": "يا سلام عليك، هذه الأصناف المتوفرة حالياً في الفرع حسب معطيات البحث — شاب هادئ وذكي وتحليلي.",
+          "file": "sounds_gemini/anime_ryu_shopBridge_146.wav",
+          "mood": "talk",
+          "durationMs": 5810,
           "tier": "vip"
         }
       ],
@@ -1608,7 +1681,13 @@
           "text": "نورتنا اليوم، تمت إضافة الصنف بدقة، هل هناك إضافة أخرى — شاب هادئ وذكي وتحليلي.",
           "file": "sounds_gemini/anime_ryu_added_132.wav",
           "mood": "talk",
-          "durationMs": 6410,
+          "tier": "vip"
+        },
+        {
+          "text": "تمت إضافة الصنف بدقة، هل هناك إضافة أخرى، قول يلي بناسبك.",
+          "file": "sounds_gemini/anime_ryu_added_147.wav",
+          "mood": "talk",
+          "durationMs": 5450,
           "tier": "vip"
         }
       ],
@@ -1665,7 +1744,13 @@
           "text": "الصنف المطلوب غير متوفر حالياً، وهذا بديل قريب متوفر، نكمل سوا بكل نشاط.",
           "file": "sounds_gemini/anime_ryu_alternative_133.wav",
           "mood": "talk",
-          "durationMs": 7530,
+          "tier": "vip"
+        },
+        {
+          "text": "أبشر يا غالي، الصنف المطلوب غير متوفر حالياً، وهذا بديل قريب متوفر — شاب هادئ وذكي وتحليلي.",
+          "file": "sounds_gemini/anime_ryu_alternative_148.wav",
+          "mood": "talk",
+          "durationMs": 6250,
           "tier": "vip"
         }
       ],
@@ -1722,7 +1807,6 @@
           "text": "يا هلا فيك، إذا كنت تقارن بين خيارات، أخبرني بميزانيتك أو حاجتك لأرتبها لك — شاب هادئ وذكي وتحليلي.",
           "file": "sounds_gemini/anime_ryu_idleNudge_134.wav",
           "mood": "talk",
-          "durationMs": 7890,
           "tier": "vip"
         }
       ],
@@ -1773,6 +1857,13 @@
           "text": "على عيني، دمت بخير وصفاء، أنا هنا متى ما احتجت لمشورة أو طلب — شاب هادئ وذكي وتحليلي.",
           "file": "sounds_gemini/anime_ryu_farewell_120.wav",
           "mood": "talk",
+          "tier": "vip"
+        },
+        {
+          "text": "دمت بخير وصفاء، أنا هنا متى ما احتجت لمشورة أو طلب، نكمل سوا بكل نشاط.",
+          "file": "sounds_gemini/anime_ryu_farewell_135.wav",
+          "mood": "talk",
+          "durationMs": 7490,
           "tier": "vip"
         }
       ]
