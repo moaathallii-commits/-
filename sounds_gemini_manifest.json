@@ -1,6 +1,6 @@
 {
   "version": "5.0-vip10x-std5x",
-  "updatedAt": "2026-11-30T01:22:28Z",
+  "updatedAt": "2026-11-30T11:32:53Z",
   "personas": {
     "anime_ritaj": {
       "greet": [
@@ -1884,7 +1884,13 @@
           "text": "أهلاً بالبطل! جاهز نبدأ مغامرة اليوم ونشعل الحماس، خبرني شو ببالك؟",
           "file": "sounds_gemini/anime_zain_greet_31.wav",
           "mood": "excited",
-          "durationMs": 5450,
+          "tier": "vip"
+        },
+        {
+          "text": "بكل سرور، أهلاً بالبطل! جاهز نبدأ مغامرة اليوم ونشعل الحماس — شبابي حيوي ومندفع وحماسي جداً كبطل أنمي.",
+          "file": "sounds_gemini/anime_zain_greet_46.wav",
+          "mood": "excited",
+          "durationMs": 5050,
           "tier": "vip"
         }
       ],
@@ -1905,7 +1911,13 @@
           "text": "حياك الله، صباح الهمة والانطلاق! أبطالنا بيبدأوا يومهم بطاقة وعزيمة — شبابي حيوي ومندفع وحماسي جداً كبطل أنمي.",
           "file": "sounds_gemini/anime_zain_greetMorning_32.wav",
           "mood": "excited",
-          "durationMs": 6090,
+          "tier": "vip"
+        },
+        {
+          "text": "صباح الهمة والانطلاق! أبطالنا بيبدأوا يومهم بطاقة وعزيمة، خلينا نرتبها على رواق.",
+          "file": "sounds_gemini/anime_zain_greetMorning_47.wav",
+          "mood": "excited",
+          "durationMs": 7210,
           "tier": "vip"
         }
       ],
@@ -1926,7 +1938,13 @@
           "text": "مساء الإنجاز والتركيز! نكمل يومنا بقوة وروقان، خبرني شو ببالك؟",
           "file": "sounds_gemini/anime_zain_greetEvening_33.wav",
           "mood": "talk",
-          "durationMs": 6050,
+          "tier": "vip"
+        },
+        {
+          "text": "على عيني، مساء الإنجاز والتركيز! نكمل يومنا بقوة وروقان — شبابي حيوي ومندفع وحماسي جداً كبطل أنمي.",
+          "file": "sounds_gemini/anime_zain_greetEvening_48.wav",
+          "mood": "talk",
+          "durationMs": 5810,
           "tier": "vip"
         }
       ],
@@ -1947,7 +1965,13 @@
           "text": "أهلاً بك يا غالي، عودة قوية يا بطل! مستعدين لمهمة جديدة اليوم — شبابي حيوي ومندفع وحماسي جداً كبطل أنمي.",
           "file": "sounds_gemini/anime_zain_welcomeBack_34.wav",
           "mood": "excited",
-          "durationMs": 6090,
+          "tier": "vip"
+        },
+        {
+          "text": "عودة قوية يا بطل! مستعدين لمهمة جديدة اليوم، خلينا نرتبها على رواق.",
+          "file": "sounds_gemini/anime_zain_welcomeBack_49.wav",
+          "mood": "excited",
+          "durationMs": 5770,
           "tier": "vip"
         }
       ],
@@ -1968,7 +1992,13 @@
           "text": "طاقتي عالية ومستعد لأي تحدي أو طلب، وأنت كيف همتك، وأنا جاهز أساعدك فوراً.",
           "file": "sounds_gemini/anime_zain_chatGood_35.wav",
           "mood": "excited",
-          "durationMs": 7570,
+          "tier": "vip"
+        },
+        {
+          "text": "حياك الله، طاقتي عالية ومستعد لأي تحدي أو طلب، وأنت كيف همتك — شبابي حيوي ومندفع وحماسي جداً كبطل أنمي.",
+          "file": "sounds_gemini/anime_zain_chatGood_50.wav",
+          "mood": "excited",
+          "durationMs": 6210,
           "tier": "vip"
         }
       ],
@@ -1989,7 +2019,13 @@
           "text": "تكرم عينك، كفو عليك! الاستمرارية والحماس هم سر كل نجاح — شبابي حيوي ومندفع وحماسي جداً كبطل أنمي.",
           "file": "sounds_gemini/anime_zain_thanks_36.wav",
           "mood": "talk",
-          "durationMs": 6130,
+          "tier": "vip"
+        },
+        {
+          "text": "كفو عليك! الاستمرارية والحماس هم سر كل نجاح، خلينا نرتبها على رواق.",
+          "file": "sounds_gemini/anime_zain_thanks_51.wav",
+          "mood": "talk",
+          "durationMs": 5810,
           "tier": "vip"
         }
       ],
@@ -2010,7 +2046,13 @@
           "text": "تركيز عالي وعزيمة أبطال! يلا نكمل بقوة، وأنا جاهز أساعدك فوراً.",
           "file": "sounds_gemini/anime_zain_touchHead_37.wav",
           "mood": "excited",
-          "durationMs": 5410,
+          "tier": "vip"
+        },
+        {
+          "text": "أهلاً بك يا غالي، تركيز عالي وعزيمة أبطال! يلا نكمل بقوة — شبابي حيوي ومندفع وحماسي جداً كبطل أنمي.",
+          "file": "sounds_gemini/anime_zain_touchHead_52.wav",
+          "mood": "excited",
+          "durationMs": 5730,
           "tier": "vip"
         }
       ],
@@ -2031,7 +2073,13 @@
           "text": "يا سلام عليك، الجاهزية كاملة! خطوة ورا خطوة بنوصل للي بدنا ياه — شبابي حيوي ومندفع وحماسي جداً كبطل أنمي.",
           "file": "sounds_gemini/anime_zain_touchBody_38.wav",
           "mood": "talk",
-          "durationMs": 5770,
+          "tier": "vip"
+        },
+        {
+          "text": "الجاهزية كاملة! خطوة ورا خطوة بنوصل للي بدنا ياه، شو حابب نعمل الآن؟",
+          "file": "sounds_gemini/anime_zain_touchBody_53.wav",
+          "mood": "talk",
+          "durationMs": 5890,
           "tier": "vip"
         }
       ],
@@ -2052,7 +2100,13 @@
           "text": "ابدأ بمهمة صغيرة وخفيفة ورح تلاقي الحماس لحاله انطلق وكمل، وأنا جاهز أساعدك فوراً.",
           "file": "sounds_gemini/anime_zain_tip_39.wav",
           "mood": "talk",
-          "durationMs": 6890,
+          "tier": "vip"
+        },
+        {
+          "text": "تكرم عينك، ابدأ بمهمة صغيرة وخفيفة ورح تلاقي الحماس لحاله انطلق وكمل — شبابي حيوي ومندفع وحماسي جداً كبطل أنمي.",
+          "file": "sounds_gemini/anime_zain_tip_54.wav",
+          "mood": "talk",
+          "durationMs": 6010,
           "tier": "vip"
         }
       ],
@@ -2073,7 +2127,13 @@
           "text": "أبشر يا غالي، تحدي الأبطال: شو الهدف يلي إذا أنجزته اليوم رح تفخر فيه — شبابي حيوي ومندفع وحماسي جداً كبطل أنمي.",
           "file": "sounds_gemini/anime_zain_challenge_40.wav",
           "mood": "challenge",
-          "durationMs": 6290,
+          "tier": "vip"
+        },
+        {
+          "text": "تحدي الأبطال: شو الهدف يلي إذا أنجزته اليوم رح تفخر فيه، شو حابب نعمل الآن؟",
+          "file": "sounds_gemini/anime_zain_challenge_55.wav",
+          "mood": "challenge",
+          "durationMs": 6170,
           "tier": "vip"
         }
       ],
@@ -2094,7 +2154,13 @@
           "text": "هي خيارات الطاقة والنشاط المتوفرة حالياً في متجر معاذ، وأنا جاهز أساعدك فوراً.",
           "file": "sounds_gemini/anime_zain_shopBridge_41.wav",
           "mood": "talk",
-          "durationMs": 6770,
+          "tier": "vip"
+        },
+        {
+          "text": "يا سلام عليك، هي خيارات الطاقة والنشاط المتوفرة حالياً في متجر معاذ — شبابي حيوي ومندفع وحماسي جداً كبطل أنمي.",
+          "file": "sounds_gemini/anime_zain_shopBridge_56.wav",
+          "mood": "talk",
+          "durationMs": 6010,
           "tier": "vip"
         }
       ],
@@ -2115,7 +2181,13 @@
           "text": "نورتنا اليوم، ممتاز يا بطل، تمت الإضافة بنجاح، نكمل المهمة — شبابي حيوي ومندفع وحماسي جداً كبطل أنمي.",
           "file": "sounds_gemini/anime_zain_added_42.wav",
           "mood": "excited",
-          "durationMs": 5930,
+          "tier": "vip"
+        },
+        {
+          "text": "ممتاز يا بطل، تمت الإضافة بنجاح، نكمل المهمة، شو حابب نعمل الآن؟",
+          "file": "sounds_gemini/anime_zain_added_57.wav",
+          "mood": "excited",
+          "durationMs": 6130,
           "tier": "vip"
         }
       ],
@@ -2136,7 +2208,13 @@
           "text": "هاد الصنف غير متوفر هلق، جرب هالبديل المتوفر وانطلق، خلينا نرتبها على رواق.",
           "file": "sounds_gemini/anime_zain_alternative_43.wav",
           "mood": "talk",
-          "durationMs": 6130,
+          "tier": "vip"
+        },
+        {
+          "text": "أبشر يا غالي، هاد الصنف غير متوفر هلق، جرب هالبديل المتوفر وانطلق — شبابي حيوي ومندفع وحماسي جداً كبطل أنمي.",
+          "file": "sounds_gemini/anime_zain_alternative_58.wav",
+          "mood": "talk",
+          "durationMs": 5330,
           "tier": "vip"
         }
       ],
@@ -2151,7 +2229,13 @@
           "text": "يلا يا بطل، حدد يلي بدك ياه أو جرّب تحدي سريع نكسر فيه الملل، خبرني شو ببالك؟",
           "file": "sounds_gemini/anime_zain_idleNudge_29.wav",
           "mood": "talk",
-          "durationMs": 6290,
+          "tier": "vip"
+        },
+        {
+          "text": "يا هلا فيك، يلا يا بطل، حدد يلي بدك ياه أو جرّب تحدي سريع نكسر فيه الملل — شبابي حيوي ومندفع وحماسي جداً كبطل أنمي.",
+          "file": "sounds_gemini/anime_zain_idleNudge_44.wav",
+          "mood": "talk",
+          "durationMs": 6650,
           "tier": "vip"
         }
       ],
@@ -2166,7 +2250,13 @@
           "text": "على عيني، إلى اللقاء يا بطل، خليك دايماً قد التحدي وبأعلى طاقة — شبابي حيوي ومندفع وحماسي جداً كبطل أنمي.",
           "file": "sounds_gemini/anime_zain_farewell_30.wav",
           "mood": "talk",
-          "durationMs": 5490,
+          "tier": "vip"
+        },
+        {
+          "text": "إلى اللقاء يا بطل، خليك دايماً قد التحدي وبأعلى طاقة، خلينا نرتبها على رواق.",
+          "file": "sounds_gemini/anime_zain_farewell_45.wav",
+          "mood": "talk",
+          "durationMs": 6210,
           "tier": "vip"
         }
       ]
