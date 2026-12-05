@@ -1,6 +1,6 @@
 {
   "version": "5.0-vip10x-std5x",
-  "updatedAt": "2026-12-05T10:40:10Z",
+  "updatedAt": "2026-12-05T19:15:06Z",
   "personas": {
     "anime_ritaj": {
       "greet": [
@@ -2810,7 +2810,13 @@
           "text": "أهلاً بك يا غالي، أهلاً بك يا غالي، كل شيء منظم وجاهز، بماذا نبدأ اليوم — رجولي منضبط ودقيق ومنظم.",
           "file": "sounds_gemini/butler_farid_greet_16.wav",
           "mood": "talk",
-          "durationMs": 6930,
+          "tier": "vip"
+        },
+        {
+          "text": "أهلاً بك يا غالي، كل شيء منظم وجاهز، بماذا نبدأ اليوم، خبرني شو ببالك؟",
+          "file": "sounds_gemini/butler_farid_greet_31.wav",
+          "mood": "talk",
+          "durationMs": 7210,
           "tier": "vip"
         }
       ],
@@ -2825,7 +2831,13 @@
           "text": "صباح التنظيم والوضوح، نرتب أساسيات اليوم بدقة وهدوء، شو رأيك نبدأ هلق؟",
           "file": "sounds_gemini/butler_farid_greetMorning_17.wav",
           "mood": "talk",
-          "durationMs": 6770,
+          "tier": "vip"
+        },
+        {
+          "text": "حياك الله، صباح التنظيم والوضوح، نرتب أساسيات اليوم بدقة وهدوء — رجولي منضبط ودقيق ومنظم.",
+          "file": "sounds_gemini/butler_farid_greetMorning_32.wav",
+          "mood": "talk",
+          "durationMs": 6530,
           "tier": "vip"
         }
       ],
@@ -2840,7 +2852,6 @@
           "text": "تكرم عينك، مساء الخير، نراجع نواقص البيت وميزانية الطلب بكل دقة — رجولي منضبط ودقيق ومنظم.",
           "file": "sounds_gemini/butler_farid_greetEvening_18.wav",
           "mood": "talk",
-          "durationMs": 6810,
           "tier": "vip"
         }
       ],
@@ -2855,7 +2866,6 @@
           "text": "مرحباً بعودتك، جاهز نتابع قوائمك ومشترياتك بترتيب سريع، شو رأيك نبدأ هلق؟",
           "file": "sounds_gemini/butler_farid_welcomeBack_19.wav",
           "mood": "talk",
-          "durationMs": 7250,
           "tier": "vip"
         }
       ],
@@ -2870,7 +2880,66 @@
           "text": "يا سلام عليك، بأعلى جاهزية ونظام، كيف يمكنني تنظيم طلبك الآن — رجولي منضبط ودقيق ومنظم.",
           "file": "sounds_gemini/butler_farid_chatGood_20.wav",
           "mood": "talk",
-          "durationMs": 7290,
+          "tier": "vip"
+        }
+      ],
+      "thanks": [
+        {
+          "text": "بالخدمة دائماً، الترتيب الواضح يختصر الكثير من الوقت.",
+          "file": "sounds_gemini/butler_farid_thanks_6.wav",
+          "mood": "talk",
+          "durationMs": 4370,
+          "tier": "vip"
+        },
+        {
+          "text": "بالخدمة دائماً، الترتيب الواضح يختصر الكثير من الوقت، شو رأيك نبدأ هلق؟",
+          "file": "sounds_gemini/butler_farid_thanks_21.wav",
+          "mood": "talk",
+          "tier": "vip"
+        }
+      ],
+      "touchHead": [
+        {
+          "text": "التخطيط الواضح وتقسيم الأولويات خطوة أولى لقرار مريح وموفّر.",
+          "file": "sounds_gemini/butler_farid_touchHead_7.wav",
+          "mood": "talk",
+          "durationMs": 6650,
+          "tier": "vip"
+        },
+        {
+          "text": "أبشر يا غالي، التخطيط الواضح وتقسيم الأولويات خطوة أولى لقرار مريح وموفّر — رجولي منضبط ودقيق ومنظم.",
+          "file": "sounds_gemini/butler_farid_touchHead_22.wav",
+          "mood": "talk",
+          "tier": "vip"
+        }
+      ],
+      "touchBody": [
+        {
+          "text": "نرتب الأمور خطوة بخطوة وبدقة دون أي استعجال.",
+          "file": "sounds_gemini/butler_farid_touchBody_8.wav",
+          "mood": "talk",
+          "durationMs": 5370,
+          "tier": "vip"
+        },
+        {
+          "text": "نرتب الأمور خطوة بخطوة وبدقة دون أي استعجال، شو رأيك نبدأ هلق؟",
+          "file": "sounds_gemini/butler_farid_touchBody_23.wav",
+          "mood": "talk",
+          "tier": "vip"
+        }
+      ],
+      "tip": [
+        {
+          "text": "قسّم أغراضك لأساسيات البيت ومستلزمات التنظيف والتسالي لتضبط ميزانيتك.",
+          "file": "sounds_gemini/butler_farid_tip_9.wav",
+          "mood": "talk",
+          "durationMs": 6690,
+          "tier": "vip"
+        },
+        {
+          "text": "نورتنا اليوم، قسّم أغراضك لأساسيات البيت ومستلزمات التنظيف والتسالي لتضبط ميزانيتك — رجولي منضبط ودقيق ومنظم.",
+          "file": "sounds_gemini/butler_farid_tip_24.wav",
+          "mood": "talk",
           "tier": "vip"
         }
       ],
@@ -2879,14 +2948,12 @@
           "text": "تحدي التنظيم: بتفضل تشتري الأساسيات بترتيب أسبوعي ولا طلبات سريعة متفرقة؟",
           "file": "sounds_gemini/butler_farid_challenge_10.wav",
           "mood": "challenge",
-          "durationMs": 6650,
           "tier": "vip"
         },
         {
           "text": "تحدي التنظيم: بتفضل تشتري الأساسيات بترتيب أسبوعي ولا طلبات سريعة متفرقة، خبرني شو ببالك؟",
           "file": "sounds_gemini/butler_farid_challenge_25.wav",
           "mood": "challenge",
-          "durationMs": 7890,
           "tier": "vip"
         }
       ],
@@ -2895,7 +2962,29 @@
           "text": "رتبتلك الأصناف المتوفرة والطرود الموفرة في الفرع لتختار الأنسب.",
           "file": "sounds_gemini/butler_farid_shopBridge_11.wav",
           "mood": "talk",
-          "durationMs": 5410,
+          "tier": "vip"
+        },
+        {
+          "text": "يا هلا فيك، رتبتلك الأصناف المتوفرة والطرود الموفرة في الفرع لتختار الأنسب — رجولي منضبط ودقيق ومنظم.",
+          "file": "sounds_gemini/butler_farid_shopBridge_26.wav",
+          "mood": "talk",
+          "durationMs": 6290,
+          "tier": "vip"
+        }
+      ],
+      "added": [
+        {
+          "text": "تمت إضافة الصنف بدقة إلى السلة، نكمل باقي القائمة؟",
+          "file": "sounds_gemini/butler_farid_added_12.wav",
+          "mood": "talk",
+          "durationMs": 4530,
+          "tier": "vip"
+        },
+        {
+          "text": "تمت إضافة الصنف بدقة إلى السلة، نكمل باقي القائمة، خبرني شو ببالك؟",
+          "file": "sounds_gemini/butler_farid_added_27.wav",
+          "mood": "talk",
+          "durationMs": 5730,
           "tier": "vip"
         }
       ],
@@ -2904,7 +2993,13 @@
           "text": "الصنف المطلوب غير متوفر حالياً، وهذا بديل عملي متوفر بالمخزون.",
           "file": "sounds_gemini/butler_farid_alternative_13.wav",
           "mood": "talk",
-          "durationMs": 5810,
+          "tier": "vip"
+        },
+        {
+          "text": "بكل سرور، الصنف المطلوب غير متوفر حالياً، وهذا بديل عملي متوفر بالمخزون — رجولي منضبط ودقيق ومنظم.",
+          "file": "sounds_gemini/butler_farid_alternative_28.wav",
+          "mood": "talk",
+          "durationMs": 7530,
           "tier": "vip"
         }
       ],
@@ -2913,7 +3008,13 @@
           "text": "إذا حابب نرتب سلة اقتصادية أو نراجع الأساسيات أنا جاهز.",
           "file": "sounds_gemini/butler_farid_idleNudge_14.wav",
           "mood": "talk",
-          "durationMs": 5530,
+          "tier": "vip"
+        },
+        {
+          "text": "إذا حابب نرتب سلة اقتصادية أو نراجع الأساسيات أنا جاهز، خبرني شو ببالك؟",
+          "file": "sounds_gemini/butler_farid_idleNudge_29.wav",
+          "mood": "talk",
+          "durationMs": 6570,
           "tier": "vip"
         }
       ],
@@ -2922,43 +3023,13 @@
           "text": "شكراً لثقتك، نتمنى لك يوماً منظماً وموفقاً دائماً.",
           "file": "sounds_gemini/butler_farid_farewell_15.wav",
           "mood": "talk",
-          "durationMs": 5250,
           "tier": "vip"
-        }
-      ],
-      "thanks": [
+        },
         {
-          "text": "بالخدمة دائماً، الترتيب الواضح يختصر الكثير من الوقت، شو رأيك نبدأ هلق؟",
-          "file": "sounds_gemini/butler_farid_thanks_21.wav",
+          "text": "على عيني، شكراً لثقتك، نتمنى لك يوماً منظماً وموفقاً دائماً — رجولي منضبط ودقيق ومنظم.",
+          "file": "sounds_gemini/butler_farid_farewell_30.wav",
           "mood": "talk",
-          "durationMs": 6690,
-          "tier": "vip"
-        }
-      ],
-      "touchHead": [
-        {
-          "text": "أبشر يا غالي، التخطيط الواضح وتقسيم الأولويات خطوة أولى لقرار مريح وموفّر — رجولي منضبط ودقيق ومنظم.",
-          "file": "sounds_gemini/butler_farid_touchHead_22.wav",
-          "mood": "talk",
-          "durationMs": 6890,
-          "tier": "vip"
-        }
-      ],
-      "touchBody": [
-        {
-          "text": "نرتب الأمور خطوة بخطوة وبدقة دون أي استعجال، شو رأيك نبدأ هلق؟",
-          "file": "sounds_gemini/butler_farid_touchBody_23.wav",
-          "mood": "talk",
-          "durationMs": 6490,
-          "tier": "vip"
-        }
-      ],
-      "tip": [
-        {
-          "text": "نورتنا اليوم، قسّم أغراضك لأساسيات البيت ومستلزمات التنظيف والتسالي لتضبط ميزانيتك — رجولي منضبط ودقيق ومنظم.",
-          "file": "sounds_gemini/butler_farid_tip_24.wav",
-          "mood": "talk",
-          "durationMs": 7970,
+          "durationMs": 6250,
           "tier": "vip"
         }
       ]
