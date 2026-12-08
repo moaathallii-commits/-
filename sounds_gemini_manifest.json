@@ -1,6 +1,6 @@
 {
   "version": "5.0-vip10x-std5x",
-  "updatedAt": "2026-12-08T07:40:35Z",
+  "updatedAt": "2026-12-08T20:23:45Z",
   "personas": {
     "anime_ritaj": {
       "greet": [
@@ -2847,6 +2847,13 @@
           "file": "sounds_gemini/butler_farid_greet_106.wav",
           "mood": "talk",
           "tier": "vip"
+        },
+        {
+          "text": "أهلاً بك يا غالي، كل شيء منظم وجاهز، بماذا نبدأ اليوم، خلينا نرتبها على رواق.",
+          "file": "sounds_gemini/butler_farid_greet_121.wav",
+          "mood": "talk",
+          "durationMs": 6530,
+          "tier": "vip"
         }
       ],
       "greetMorning": [
@@ -2896,7 +2903,13 @@
           "text": "صباح التنظيم والوضوح، نرتب أساسيات اليوم بدقة وهدوء، وأنا جاهز أساعدك فوراً.",
           "file": "sounds_gemini/butler_farid_greetMorning_107.wav",
           "mood": "talk",
-          "durationMs": 7250,
+          "tier": "vip"
+        },
+        {
+          "text": "حياك الله، صباح التنظيم والوضوح، نرتب أساسيات اليوم بدقة وهدوء — رجولي منضبط ودقيق ومنظم.",
+          "file": "sounds_gemini/butler_farid_greetMorning_122.wav",
+          "mood": "talk",
+          "durationMs": 6770,
           "tier": "vip"
         }
       ],
@@ -2948,6 +2961,13 @@
           "file": "sounds_gemini/butler_farid_greetEvening_108.wav",
           "mood": "talk",
           "tier": "vip"
+        },
+        {
+          "text": "مساء الخير، نراجع نواقص البيت وميزانية الطلب بكل دقة، خلينا نرتبها على رواق.",
+          "file": "sounds_gemini/butler_farid_greetEvening_123.wav",
+          "mood": "talk",
+          "durationMs": 7210,
+          "tier": "vip"
         }
       ],
       "welcomeBack": [
@@ -2997,7 +3017,13 @@
           "text": "مرحباً بعودتك، جاهز نتابع قوائمك ومشترياتك بترتيب سريع، وأنا جاهز أساعدك فوراً.",
           "file": "sounds_gemini/butler_farid_welcomeBack_109.wav",
           "mood": "talk",
-          "durationMs": 7570,
+          "tier": "vip"
+        },
+        {
+          "text": "أهلاً بك يا غالي، مرحباً بعودتك، جاهز نتابع قوائمك ومشترياتك بترتيب سريع — رجولي منضبط ودقيق ومنظم.",
+          "file": "sounds_gemini/butler_farid_welcomeBack_124.wav",
+          "mood": "talk",
+          "durationMs": 7010,
           "tier": "vip"
         }
       ],
@@ -3048,7 +3074,13 @@
           "text": "يا سلام عليك، بأعلى جاهزية ونظام، كيف يمكنني تنظيم طلبك الآن — رجولي منضبط ودقيق ومنظم.",
           "file": "sounds_gemini/butler_farid_chatGood_110.wav",
           "mood": "talk",
-          "durationMs": 6490,
+          "tier": "vip"
+        },
+        {
+          "text": "بأعلى جاهزية ونظام، كيف يمكنني تنظيم طلبك الآن، شو حابب نعمل الآن؟",
+          "file": "sounds_gemini/butler_farid_chatGood_125.wav",
+          "mood": "talk",
+          "durationMs": 5850,
           "tier": "vip"
         }
       ],
@@ -3100,6 +3132,13 @@
           "file": "sounds_gemini/butler_farid_thanks_111.wav",
           "mood": "talk",
           "tier": "vip"
+        },
+        {
+          "text": "تكرم عينك، بالخدمة دائماً، الترتيب الواضح يختصر الكثير من الوقت — رجولي منضبط ودقيق ومنظم.",
+          "file": "sounds_gemini/butler_farid_thanks_126.wav",
+          "mood": "talk",
+          "durationMs": 5890,
+          "tier": "vip"
         }
       ],
       "touchHead": [
@@ -3143,6 +3182,13 @@
           "text": "التخطيط الواضح وتقسيم الأولويات خطوة أولى لقرار مريح وموفّر، خبرني شو ببالك؟",
           "file": "sounds_gemini/butler_farid_touchHead_97.wav",
           "mood": "talk",
+          "tier": "vip"
+        },
+        {
+          "text": "أبشر يا غالي، التخطيط الواضح وتقسيم الأولويات خطوة أولى لقرار مريح وموفّر — رجولي منضبط ودقيق ومنظم.",
+          "file": "sounds_gemini/butler_farid_touchHead_112.wav",
+          "mood": "talk",
+          "durationMs": 7250,
           "tier": "vip"
         }
       ],
@@ -3188,6 +3234,13 @@
           "file": "sounds_gemini/butler_farid_touchBody_98.wav",
           "mood": "talk",
           "tier": "vip"
+        },
+        {
+          "text": "نرتب الأمور خطوة بخطوة وبدقة دون أي استعجال، وأنا جاهز أساعدك فوراً.",
+          "file": "sounds_gemini/butler_farid_touchBody_113.wav",
+          "mood": "talk",
+          "durationMs": 6690,
+          "tier": "vip"
         }
       ],
       "tip": [
@@ -3231,6 +3284,13 @@
           "text": "قسّم أغراضك لأساسيات البيت ومستلزمات التنظيف والتسالي لتضبط ميزانيتك، خبرني شو ببالك؟",
           "file": "sounds_gemini/butler_farid_tip_99.wav",
           "mood": "talk",
+          "tier": "vip"
+        },
+        {
+          "text": "نورتنا اليوم، قسّم أغراضك لأساسيات البيت ومستلزمات التنظيف والتسالي لتضبط ميزانيتك — رجولي منضبط ودقيق ومنظم.",
+          "file": "sounds_gemini/butler_farid_tip_114.wav",
+          "mood": "talk",
+          "durationMs": 8050,
           "tier": "vip"
         }
       ],
@@ -3276,6 +3336,13 @@
           "file": "sounds_gemini/butler_farid_challenge_100.wav",
           "mood": "challenge",
           "tier": "vip"
+        },
+        {
+          "text": "تحدي التنظيم: بتفضل تشتري الأساسيات بترتيب أسبوعي ولا طلبات سريعة متفرقة، خلينا نرتبها على رواق.",
+          "file": "sounds_gemini/butler_farid_challenge_115.wav",
+          "mood": "challenge",
+          "durationMs": 9490,
+          "tier": "vip"
         }
       ],
       "shopBridge": [
@@ -3319,6 +3386,13 @@
           "text": "رتبتلك الأصناف المتوفرة والطرود الموفرة في الفرع لتختار الأنسب، خبرني شو ببالك؟",
           "file": "sounds_gemini/butler_farid_shopBridge_101.wav",
           "mood": "talk",
+          "tier": "vip"
+        },
+        {
+          "text": "يا هلا فيك، رتبتلك الأصناف المتوفرة والطرود الموفرة في الفرع لتختار الأنسب — رجولي منضبط ودقيق ومنظم.",
+          "file": "sounds_gemini/butler_farid_shopBridge_116.wav",
+          "mood": "talk",
+          "durationMs": 7130,
           "tier": "vip"
         }
       ],
@@ -3364,6 +3438,13 @@
           "file": "sounds_gemini/butler_farid_added_102.wav",
           "mood": "talk",
           "tier": "vip"
+        },
+        {
+          "text": "تمت إضافة الصنف بدقة إلى السلة، نكمل باقي القائمة، خلينا نرتبها على رواق.",
+          "file": "sounds_gemini/butler_farid_added_117.wav",
+          "mood": "talk",
+          "durationMs": 6810,
+          "tier": "vip"
         }
       ],
       "alternative": [
@@ -3407,6 +3488,13 @@
           "text": "الصنف المطلوب غير متوفر حالياً، وهذا بديل عملي متوفر بالمخزون، خبرني شو ببالك؟",
           "file": "sounds_gemini/butler_farid_alternative_103.wav",
           "mood": "talk",
+          "tier": "vip"
+        },
+        {
+          "text": "بكل سرور، الصنف المطلوب غير متوفر حالياً، وهذا بديل عملي متوفر بالمخزون — رجولي منضبط ودقيق ومنظم.",
+          "file": "sounds_gemini/butler_farid_alternative_118.wav",
+          "mood": "talk",
+          "durationMs": 7690,
           "tier": "vip"
         }
       ],
@@ -3452,6 +3540,13 @@
           "file": "sounds_gemini/butler_farid_idleNudge_104.wav",
           "mood": "talk",
           "tier": "vip"
+        },
+        {
+          "text": "إذا حابب نرتب سلة اقتصادية أو نراجع الأساسيات أنا جاهز، خلينا نرتبها على رواق.",
+          "file": "sounds_gemini/butler_farid_idleNudge_119.wav",
+          "mood": "talk",
+          "durationMs": 6890,
+          "tier": "vip"
         }
       ],
       "farewell": [
@@ -3495,7 +3590,13 @@
           "text": "شكراً لثقتك، نتمنى لك يوماً منظماً وموفقاً دائماً، خبرني شو ببالك؟",
           "file": "sounds_gemini/butler_farid_farewell_105.wav",
           "mood": "talk",
-          "durationMs": 6690,
+          "tier": "vip"
+        },
+        {
+          "text": "على عيني، شكراً لثقتك، نتمنى لك يوماً منظماً وموفقاً دائماً — رجولي منضبط ودقيق ومنظم.",
+          "file": "sounds_gemini/butler_farid_farewell_120.wav",
+          "mood": "talk",
+          "durationMs": 6210,
           "tier": "vip"
         }
       ]
