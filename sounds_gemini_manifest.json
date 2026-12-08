@@ -1,6 +1,6 @@
 {
   "version": "5.0-vip10x-std5x",
-  "updatedAt": "2026-12-07T21:51:32Z",
+  "updatedAt": "2026-12-08T07:40:35Z",
   "personas": {
     "anime_ritaj": {
       "greet": [
@@ -2891,6 +2891,13 @@
           "file": "sounds_gemini/butler_farid_greetMorning_92.wav",
           "mood": "talk",
           "tier": "vip"
+        },
+        {
+          "text": "صباح التنظيم والوضوح، نرتب أساسيات اليوم بدقة وهدوء، وأنا جاهز أساعدك فوراً.",
+          "file": "sounds_gemini/butler_farid_greetMorning_107.wav",
+          "mood": "talk",
+          "durationMs": 7250,
+          "tier": "vip"
         }
       ],
       "greetEvening": [
@@ -2985,6 +2992,13 @@
           "file": "sounds_gemini/butler_farid_welcomeBack_94.wav",
           "mood": "talk",
           "tier": "vip"
+        },
+        {
+          "text": "مرحباً بعودتك، جاهز نتابع قوائمك ومشترياتك بترتيب سريع، وأنا جاهز أساعدك فوراً.",
+          "file": "sounds_gemini/butler_farid_welcomeBack_109.wav",
+          "mood": "talk",
+          "durationMs": 7570,
+          "tier": "vip"
         }
       ],
       "chatGood": [
@@ -3029,6 +3043,13 @@
           "file": "sounds_gemini/butler_farid_chatGood_95.wav",
           "mood": "talk",
           "tier": "vip"
+        },
+        {
+          "text": "يا سلام عليك، بأعلى جاهزية ونظام، كيف يمكنني تنظيم طلبك الآن — رجولي منضبط ودقيق ومنظم.",
+          "file": "sounds_gemini/butler_farid_chatGood_110.wav",
+          "mood": "talk",
+          "durationMs": 6490,
+          "tier": "vip"
         }
       ],
       "thanks": [
@@ -3072,7 +3093,6 @@
           "text": "نورتنا اليوم، بالخدمة دائماً، الترتيب الواضح يختصر الكثير من الوقت — رجولي منضبط ودقيق ومنظم.",
           "file": "sounds_gemini/butler_farid_thanks_96.wav",
           "mood": "talk",
-          "durationMs": 7370,
           "tier": "vip"
         },
         {
@@ -3123,7 +3143,6 @@
           "text": "التخطيط الواضح وتقسيم الأولويات خطوة أولى لقرار مريح وموفّر، خبرني شو ببالك؟",
           "file": "sounds_gemini/butler_farid_touchHead_97.wav",
           "mood": "talk",
-          "durationMs": 8850,
           "tier": "vip"
         }
       ],
@@ -3168,7 +3187,6 @@
           "text": "يا هلا فيك، نرتب الأمور خطوة بخطوة وبدقة دون أي استعجال — رجولي منضبط ودقيق ومنظم.",
           "file": "sounds_gemini/butler_farid_touchBody_98.wav",
           "mood": "talk",
-          "durationMs": 6370,
           "tier": "vip"
         }
       ],
@@ -3207,7 +3225,6 @@
           "text": "على عيني، قسّم أغراضك لأساسيات البيت ومستلزمات التنظيف والتسالي لتضبط ميزانيتك — رجولي منضبط ودقيق ومنظم.",
           "file": "sounds_gemini/butler_farid_tip_84.wav",
           "mood": "talk",
-          "durationMs": 7610,
           "tier": "vip"
         },
         {
@@ -3296,14 +3313,12 @@
           "text": "حياك الله، رتبتلك الأصناف المتوفرة والطرود الموفرة في الفرع لتختار الأنسب — رجولي منضبط ودقيق ومنظم.",
           "file": "sounds_gemini/butler_farid_shopBridge_86.wav",
           "mood": "talk",
-          "durationMs": 7010,
           "tier": "vip"
         },
         {
           "text": "رتبتلك الأصناف المتوفرة والطرود الموفرة في الفرع لتختار الأنسب، خبرني شو ببالك؟",
           "file": "sounds_gemini/butler_farid_shopBridge_101.wav",
           "mood": "talk",
-          "durationMs": 7250,
           "tier": "vip"
         }
       ],
@@ -3386,7 +3401,6 @@
           "text": "أهلاً بك يا غالي، الصنف المطلوب غير متوفر حالياً، وهذا بديل عملي متوفر بالمخزون — رجولي منضبط ودقيق ومنظم.",
           "file": "sounds_gemini/butler_farid_alternative_88.wav",
           "mood": "talk",
-          "durationMs": 7810,
           "tier": "vip"
         },
         {
@@ -3431,14 +3445,12 @@
           "text": "إذا حابب نرتب سلة اقتصادية أو نراجع الأساسيات أنا جاهز، شو رأيك نبدأ هلق؟",
           "file": "sounds_gemini/butler_farid_idleNudge_89.wav",
           "mood": "talk",
-          "durationMs": 6650,
           "tier": "vip"
         },
         {
           "text": "حياك الله، إذا حابب نرتب سلة اقتصادية أو نراجع الأساسيات أنا جاهز — رجولي منضبط ودقيق ومنظم.",
           "file": "sounds_gemini/butler_farid_idleNudge_104.wav",
           "mood": "talk",
-          "durationMs": 6450,
           "tier": "vip"
         }
       ],
@@ -3477,6 +3489,13 @@
           "text": "تكرم عينك، شكراً لثقتك، نتمنى لك يوماً منظماً وموفقاً دائماً — رجولي منضبط ودقيق ومنظم.",
           "file": "sounds_gemini/butler_farid_farewell_90.wav",
           "mood": "talk",
+          "tier": "vip"
+        },
+        {
+          "text": "شكراً لثقتك، نتمنى لك يوماً منظماً وموفقاً دائماً، خبرني شو ببالك؟",
+          "file": "sounds_gemini/butler_farid_farewell_105.wav",
+          "mood": "talk",
+          "durationMs": 6690,
           "tier": "vip"
         }
       ]
