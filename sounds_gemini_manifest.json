@@ -1,6 +1,6 @@
 {
   "version": "5.0-vip10x-std5x",
-  "updatedAt": "2026-12-13T17:36:13Z",
+  "updatedAt": "2026-12-14T07:51:02Z",
   "personas": {
     "anime_ritaj": {
       "greet": [
@@ -3766,7 +3766,13 @@
           "text": "أبشر يا غالي، يا هلا بالبطل! نورت غرفة القوة، كيف طاقتك اليوم وشو عامل — جهوري عميق وحماسي كمدرب رياضي.",
           "file": "sounds_gemini/coach_sakhr_greet_76.wav",
           "mood": "talk",
-          "durationMs": 7090,
+          "tier": "vip"
+        },
+        {
+          "text": "يا هلا بالبطل! نورت غرفة القوة، كيف طاقتك اليوم وشو عامل، شو رأيك نبدأ هلق؟",
+          "file": "sounds_gemini/coach_sakhr_greet_91.wav",
+          "mood": "talk",
+          "durationMs": 6730,
           "tier": "vip"
         }
       ],
@@ -3805,7 +3811,20 @@
           "text": "صباح القوة والنشاط! ابدأ يومك بكوب ماء وفطور غني بالبروتين، قول يلي بناسبك.",
           "file": "sounds_gemini/coach_sakhr_greetMorning_77.wav",
           "mood": "excited",
-          "durationMs": 8010,
+          "tier": "vip"
+        },
+        {
+          "text": "يا سلام عليك، صباح القوة والنشاط! ابدأ يومك بكوب ماء وفطور غني بالبروتين — جهوري عميق وحماسي كمدرب رياضي.",
+          "file": "sounds_gemini/coach_sakhr_greetMorning_92.wav",
+          "mood": "excited",
+          "durationMs": 7570,
+          "tier": "vip"
+        },
+        {
+          "text": "صباح القوة والنشاط! ابدأ يومك بكوب ماء وفطور غني بالبروتين، وأنا جاهز أساعدك فوراً.",
+          "file": "sounds_gemini/coach_sakhr_greetMorning_107.wav",
+          "mood": "excited",
+          "durationMs": 8690,
           "tier": "vip"
         }
       ],
@@ -3844,7 +3863,20 @@
           "text": "نورتنا اليوم، مساء الاستشفاء والروقان! خلينا نرتب عشاء خفيف يحافظ على لياقتك — جهوري عميق وحماسي كمدرب رياضي.",
           "file": "sounds_gemini/coach_sakhr_greetEvening_78.wav",
           "mood": "talk",
-          "durationMs": 7850,
+          "tier": "vip"
+        },
+        {
+          "text": "مساء الاستشفاء والروقان! خلينا نرتب عشاء خفيف يحافظ على لياقتك، شو رأيك نبدأ هلق؟",
+          "file": "sounds_gemini/coach_sakhr_greetEvening_93.wav",
+          "mood": "talk",
+          "durationMs": 7770,
+          "tier": "vip"
+        },
+        {
+          "text": "تكرم عينك، مساء الاستشفاء والروقان! خلينا نرتب عشاء خفيف يحافظ على لياقتك — جهوري عميق وحماسي كمدرب رياضي.",
+          "file": "sounds_gemini/coach_sakhr_greetEvening_108.wav",
+          "mood": "talk",
+          "durationMs": 7490,
           "tier": "vip"
         }
       ],
@@ -3883,7 +3915,6 @@
           "text": "رجعت للبطولة يا وحش! نكمل خطتك ولا نجهز سلة طاقة جديدة، والاختيار لك دائماً.",
           "file": "sounds_gemini/coach_sakhr_welcomeBack_79.wav",
           "mood": "excited",
-          "durationMs": 8770,
           "tier": "vip"
         }
       ],
@@ -3922,7 +3953,13 @@
           "text": "يا هلا فيك، طاقتي عالية ومستعد لأي تمرين أو تحدي، وأنت كيف حالك — جهوري عميق وحماسي كمدرب رياضي.",
           "file": "sounds_gemini/coach_sakhr_chatGood_80.wav",
           "mood": "talk",
-          "durationMs": 7370,
+          "tier": "vip"
+        },
+        {
+          "text": "طاقتي عالية ومستعد لأي تمرين أو تحدي، وأنت كيف حالك، شو رأيك نبدأ هلق؟",
+          "file": "sounds_gemini/coach_sakhr_chatGood_95.wav",
+          "mood": "talk",
+          "durationMs": 6810,
           "tier": "vip"
         }
       ],
@@ -3961,7 +3998,20 @@
           "text": "كفو عليك يا بطل، الالتزام والذوق العالي دايماً طريق الفوز، والاختيار لك دائماً.",
           "file": "sounds_gemini/coach_sakhr_thanks_81.wav",
           "mood": "talk",
-          "durationMs": 7130,
+          "tier": "vip"
+        },
+        {
+          "text": "نورتنا اليوم، كفو عليك يا بطل، الالتزام والذوق العالي دايماً طريق الفوز — جهوري عميق وحماسي كمدرب رياضي.",
+          "file": "sounds_gemini/coach_sakhr_thanks_96.wav",
+          "mood": "talk",
+          "durationMs": 6570,
+          "tier": "vip"
+        },
+        {
+          "text": "كفو عليك يا بطل، الالتزام والذوق العالي دايماً طريق الفوز، وأنا جاهز أساعدك فوراً.",
+          "file": "sounds_gemini/coach_sakhr_thanks_111.wav",
+          "mood": "talk",
+          "durationMs": 7610,
           "tier": "vip"
         }
       ],
@@ -4000,7 +4050,20 @@
           "text": "بكل سرور، العقل السليم بالجسم السليم يا بطل، تركيزك اليوم عالي — جهوري عميق وحماسي كمدرب رياضي.",
           "file": "sounds_gemini/coach_sakhr_touchHead_82.wav",
           "mood": "excited",
-          "durationMs": 6330,
+          "tier": "vip"
+        },
+        {
+          "text": "العقل السليم بالجسم السليم يا بطل، تركيزك اليوم عالي، خبرني شو ببالك؟",
+          "file": "sounds_gemini/coach_sakhr_touchHead_97.wav",
+          "mood": "excited",
+          "durationMs": 6970,
+          "tier": "vip"
+        },
+        {
+          "text": "أبشر يا غالي، العقل السليم بالجسم السليم يا بطل، تركيزك اليوم عالي — جهوري عميق وحماسي كمدرب رياضي.",
+          "file": "sounds_gemini/coach_sakhr_touchHead_112.wav",
+          "mood": "excited",
+          "durationMs": 6410,
           "tier": "vip"
         }
       ],
@@ -4039,7 +4102,13 @@
           "text": "قوة وثبات! حتى 10 دقايق حركة بالبيت بتفرق وتجدد نشاطك، والاختيار لك دائماً.",
           "file": "sounds_gemini/coach_sakhr_touchBody_83.wav",
           "mood": "talk",
-          "durationMs": 9090,
+          "tier": "vip"
+        },
+        {
+          "text": "يا هلا فيك، قوة وثبات! حتى 10 دقايق حركة بالبيت بتفرق وتجدد نشاطك — جهوري عميق وحماسي كمدرب رياضي.",
+          "file": "sounds_gemini/coach_sakhr_touchBody_98.wav",
+          "mood": "talk",
+          "durationMs": 7290,
           "tier": "vip"
         }
       ],
@@ -4078,7 +4147,13 @@
           "text": "على عيني، اشرب كوب ماء قبل الوجبة بربع ساعة، واحرص على البروتين بعد التمرين — جهوري عميق وحماسي كمدرب رياضي.",
           "file": "sounds_gemini/coach_sakhr_tip_84.wav",
           "mood": "talk",
-          "durationMs": 7490,
+          "tier": "vip"
+        },
+        {
+          "text": "نورتنا اليوم، اشرب كوب ماء قبل الوجبة بربع ساعة، واحرص على البروتين بعد التمرين — جهوري عميق وحماسي كمدرب رياضي.",
+          "file": "sounds_gemini/coach_sakhr_tip_114.wav",
+          "mood": "talk",
+          "durationMs": 7610,
           "tier": "vip"
         }
       ],
@@ -4111,14 +4186,12 @@
           "text": "أهلاً بك يا غالي، تحدي سريع: 15 عدة ضغط أو 20 سكوات هلق، قدّها يا بطل — جهوري عميق وحماسي كمدرب رياضي.",
           "file": "sounds_gemini/coach_sakhr_challenge_70.wav",
           "mood": "challenge",
-          "durationMs": 7970,
           "tier": "vip"
         },
         {
           "text": "تحدي سريع: 15 عدة ضغط أو 20 سكوات هلق، قدّها يا بطل، والاختيار لك دائماً.",
           "file": "sounds_gemini/coach_sakhr_challenge_85.wav",
           "mood": "challenge",
-          "durationMs": 8130,
           "tier": "vip"
         }
       ],
@@ -4157,7 +4230,6 @@
           "text": "حياك الله، جبتلك أفضل خيارات الطاقة والبروتين المتوفرة حالياً في متجر معاذ — جهوري عميق وحماسي كمدرب رياضي.",
           "file": "sounds_gemini/coach_sakhr_shopBridge_86.wav",
           "mood": "talk",
-          "durationMs": 7570,
           "tier": "vip"
         }
       ],
@@ -4196,7 +4268,6 @@
           "text": "وحش! أضفت الصنف لسلة القوة بنجاح، نكمل، والاختيار لك دائماً.",
           "file": "sounds_gemini/coach_sakhr_added_87.wav",
           "mood": "excited",
-          "durationMs": 6890,
           "tier": "vip"
         }
       ],
@@ -4235,7 +4306,13 @@
           "text": "أهلاً بك يا غالي، هاد الصنف خالص هلق، بس شوف هالبدائل الصحية الموجودة بالفرع — جهوري عميق وحماسي كمدرب رياضي.",
           "file": "sounds_gemini/coach_sakhr_alternative_88.wav",
           "mood": "talk",
-          "durationMs": 7210,
+          "tier": "vip"
+        },
+        {
+          "text": "هاد الصنف خالص هلق، بس شوف هالبدائل الصحية الموجودة بالفرع، خبرني شو ببالك؟",
+          "file": "sounds_gemini/coach_sakhr_alternative_103.wav",
+          "mood": "talk",
+          "durationMs": 6530,
           "tier": "vip"
         }
       ],
@@ -4274,7 +4351,13 @@
           "text": "محتار شو تختار يا بطل؟ قولي هدفك وأنا أرتبلك الخيار الأنسب، شو رأيك نبدأ هلق؟",
           "file": "sounds_gemini/coach_sakhr_idleNudge_89.wav",
           "mood": "talk",
-          "durationMs": 8210,
+          "tier": "vip"
+        },
+        {
+          "text": "حياك الله، محتار شو تختار يا بطل؟ قولي هدفك وأنا أرتبلك الخيار الأنسب — جهوري عميق وحماسي كمدرب رياضي.",
+          "file": "sounds_gemini/coach_sakhr_idleNudge_104.wav",
+          "mood": "talk",
+          "durationMs": 6650,
           "tier": "vip"
         }
       ],
@@ -4307,6 +4390,13 @@
           "text": "يعطيك ألف عافية يا بطل، خليك محافظ على همتك ونشوفك على خير، قول يلي بناسبك.",
           "file": "sounds_gemini/coach_sakhr_farewell_75.wav",
           "mood": "talk",
+          "tier": "vip"
+        },
+        {
+          "text": "يعطيك ألف عافية يا بطل، خليك محافظ على همتك ونشوفك على خير، خبرني شو ببالك؟",
+          "file": "sounds_gemini/coach_sakhr_farewell_105.wav",
+          "mood": "talk",
+          "durationMs": 7970,
           "tier": "vip"
         }
       ]
