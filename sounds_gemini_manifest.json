@@ -1,6 +1,6 @@
 {
   "version": "5.0-vip10x-std5x",
-  "updatedAt": "2026-12-16T12:21:52Z",
+  "updatedAt": "2026-12-16T21:42:50Z",
   "personas": {
     "anime_ritaj": {
       "greet": [
@@ -3790,7 +3790,6 @@
           "text": "بكل سرور، يا هلا بالبطل! نورت غرفة القوة، كيف طاقتك اليوم وشو عامل — جهوري عميق وحماسي كمدرب رياضي.",
           "file": "sounds_gemini/coach_sakhr_greet_136.wav",
           "mood": "talk",
-          "durationMs": 7370,
           "tier": "vip"
         }
       ],
@@ -3853,7 +3852,6 @@
           "text": "صباح القوة والنشاط! ابدأ يومك بكوب ماء وفطور غني بالبروتين، نكمل سوا بكل نشاط.",
           "file": "sounds_gemini/coach_sakhr_greetMorning_137.wav",
           "mood": "excited",
-          "durationMs": 9410,
           "tier": "vip"
         }
       ],
@@ -3916,7 +3914,6 @@
           "text": "على عيني، مساء الاستشفاء والروقان! خلينا نرتب عشاء خفيف يحافظ على لياقتك — جهوري عميق وحماسي كمدرب رياضي.",
           "file": "sounds_gemini/coach_sakhr_greetEvening_138.wav",
           "mood": "talk",
-          "durationMs": 6610,
           "tier": "vip"
         }
       ],
@@ -3979,7 +3976,6 @@
           "text": "رجعت للبطولة يا وحش! نكمل خطتك ولا نجهز سلة طاقة جديدة، نكمل سوا بكل نشاط.",
           "file": "sounds_gemini/coach_sakhr_welcomeBack_139.wav",
           "mood": "excited",
-          "durationMs": 8930,
           "tier": "vip"
         }
       ],
@@ -4042,7 +4038,6 @@
           "text": "حياك الله، طاقتي عالية ومستعد لأي تمرين أو تحدي، وأنت كيف حالك — جهوري عميق وحماسي كمدرب رياضي.",
           "file": "sounds_gemini/coach_sakhr_chatGood_140.wav",
           "mood": "talk",
-          "durationMs": 7210,
           "tier": "vip"
         }
       ],
@@ -4105,7 +4100,6 @@
           "text": "كفو عليك يا بطل، الالتزام والذوق العالي دايماً طريق الفوز، نكمل سوا بكل نشاط.",
           "file": "sounds_gemini/coach_sakhr_thanks_141.wav",
           "mood": "talk",
-          "durationMs": 7930,
           "tier": "vip"
         }
       ],
@@ -4168,7 +4162,6 @@
           "text": "أهلاً بك يا غالي، العقل السليم بالجسم السليم يا بطل، تركيزك اليوم عالي — جهوري عميق وحماسي كمدرب رياضي.",
           "file": "sounds_gemini/coach_sakhr_touchHead_142.wav",
           "mood": "excited",
-          "durationMs": 8170,
           "tier": "vip"
         }
       ],
@@ -4231,7 +4224,6 @@
           "text": "قوة وثبات! حتى 10 دقايق حركة بالبيت بتفرق وتجدد نشاطك، قول يلي بناسبك.",
           "file": "sounds_gemini/coach_sakhr_touchBody_143.wav",
           "mood": "talk",
-          "durationMs": 7930,
           "tier": "vip"
         }
       ],
@@ -4294,7 +4286,6 @@
           "text": "تكرم عينك، اشرب كوب ماء قبل الوجبة بربع ساعة، واحرص على البروتين بعد التمرين — جهوري عميق وحماسي كمدرب رياضي.",
           "file": "sounds_gemini/coach_sakhr_tip_144.wav",
           "mood": "talk",
-          "durationMs": 6010,
           "tier": "vip"
         }
       ],
@@ -4357,7 +4348,6 @@
           "text": "تحدي سريع: 15 عدة ضغط أو 20 سكوات هلق، قدّها يا بطل، قول يلي بناسبك.",
           "file": "sounds_gemini/coach_sakhr_challenge_145.wav",
           "mood": "challenge",
-          "durationMs": 7570,
           "tier": "vip"
         }
       ],
@@ -4420,7 +4410,6 @@
           "text": "يا سلام عليك، جبتلك أفضل خيارات الطاقة والبروتين المتوفرة حالياً في متجر معاذ — جهوري عميق وحماسي كمدرب رياضي.",
           "file": "sounds_gemini/coach_sakhr_shopBridge_146.wav",
           "mood": "talk",
-          "durationMs": 7650,
           "tier": "vip"
         }
       ],
@@ -4483,7 +4472,6 @@
           "text": "وحش! أضفت الصنف لسلة القوة بنجاح، نكمل، قول يلي بناسبك.",
           "file": "sounds_gemini/coach_sakhr_added_147.wav",
           "mood": "excited",
-          "durationMs": 5810,
           "tier": "vip"
         }
       ],
@@ -4546,7 +4534,6 @@
           "text": "أبشر يا غالي، هاد الصنف خالص هلق، بس شوف هالبدائل الصحية الموجودة بالفرع — جهوري عميق وحماسي كمدرب رياضي.",
           "file": "sounds_gemini/coach_sakhr_alternative_148.wav",
           "mood": "talk",
-          "durationMs": 6370,
           "tier": "vip"
         }
       ],
@@ -4609,7 +4596,6 @@
           "text": "محتار شو تختار يا بطل؟ قولي هدفك وأنا أرتبلك الخيار الأنسب، قول يلي بناسبك.",
           "file": "sounds_gemini/coach_sakhr_idleNudge_149.wav",
           "mood": "talk",
-          "durationMs": 7370,
           "tier": "vip"
         }
       ],
@@ -4666,12 +4652,145 @@
           "text": "يعطيك ألف عافية يا بطل، خليك محافظ على همتك ونشوفك على خير، نكمل سوا بكل نشاط.",
           "file": "sounds_gemini/coach_sakhr_farewell_135.wav",
           "mood": "talk",
-          "durationMs": 8050,
+          "tier": "vip"
+        },
+        {
+          "text": "نورتنا اليوم، يعطيك ألف عافية يا بطل، خليك محافظ على همتك ونشوفك على خير — جهوري عميق وحماسي كمدرب رياضي.",
+          "file": "sounds_gemini/coach_sakhr_farewell_150.wav",
+          "mood": "talk",
+          "durationMs": 7050,
           "tier": "vip"
         }
       ]
     },
-    "friend_fadi": {},
+    "friend_fadi": {
+      "greet": [
+        {
+          "text": "ولك هلا بالغالي! نورت الغرفة، شيل الملل وقولي شو الجو اليوم؟",
+          "file": "sounds_gemini/friend_fadi_greet_1.wav",
+          "mood": "excited",
+          "durationMs": 5290,
+          "tier": "vip"
+        }
+      ],
+      "greetMorning": [
+        {
+          "text": "صباح الفرفشة والروقان! نبلش اليوم بكاسة متة ولا قهوة تعدّل المزاج؟",
+          "file": "sounds_gemini/friend_fadi_greetMorning_2.wav",
+          "mood": "talk",
+          "durationMs": 5690,
+          "tier": "vip"
+        }
+      ],
+      "greetEvening": [
+        {
+          "text": "مساء السهرة والوناسة! المتة والموالح جاهزة، ولمّة الشباب أحلى شي!",
+          "file": "sounds_gemini/friend_fadi_greetEvening_3.wav",
+          "mood": "excited",
+          "durationMs": 5770,
+          "tier": "vip"
+        }
+      ],
+      "welcomeBack": [
+        {
+          "text": "يا مية هلا بالصديق! اشتقنالك، شو عاملين اليوم؟",
+          "file": "sounds_gemini/friend_fadi_welcomeBack_4.wav",
+          "mood": "excited",
+          "durationMs": 4170,
+          "tier": "vip"
+        }
+      ],
+      "chatGood": [
+        {
+          "text": "رايق ومبسوط وعايش الجو، أنت شو أخبارك يا صاحبي؟",
+          "file": "sounds_gemini/friend_fadi_chatGood_5.wav",
+          "mood": "talk",
+          "durationMs": 4050,
+          "tier": "vip"
+        }
+      ],
+      "thanks": [
+        {
+          "text": "ولو يا غالي، تكرم عينك، الصديق وقت الطلب والوناسة!",
+          "file": "sounds_gemini/friend_fadi_thanks_6.wav",
+          "mood": "talk",
+          "durationMs": 4290,
+          "tier": "vip"
+        }
+      ],
+      "touchHead": [
+        {
+          "text": "هاها! راسي مليان أفكار وسوالف بتطير الملل من أول دقيقة!",
+          "file": "sounds_gemini/friend_fadi_touchHead_7.wav",
+          "mood": "excited",
+          "durationMs": 5410,
+          "tier": "vip"
+        }
+      ],
+      "touchBody": [
+        {
+          "text": "جاهز لأي دردشة أو سهرة أو نقرشة عالسريع، شو ناقصك؟",
+          "file": "sounds_gemini/friend_fadi_touchBody_8.wav",
+          "mood": "talk",
+          "durationMs": 4570,
+          "tier": "vip"
+        }
+      ],
+      "tip": [
+        {
+          "text": "السهرة الحلوة مو بكثرتها، بكاسة مشروب طيبة وشوية بزر وموالح ولمّة حلوة.",
+          "file": "sounds_gemini/friend_fadi_tip_9.wav",
+          "mood": "talk",
+          "durationMs": 7570,
+          "tier": "vip"
+        }
+      ],
+      "challenge": [
+        {
+          "text": "لو خيروك هلق: بزر ولا شيبس ولا بسكوت بالشوكولاتة بالسهرة؟ اختار فوراً!",
+          "file": "sounds_gemini/friend_fadi_challenge_10.wav",
+          "mood": "challenge",
+          "durationMs": 5810,
+          "tier": "vip"
+        }
+      ],
+      "shopBridge": [
+        {
+          "text": "لحتى تضبط السهرة، هي أطيب التسالي والمشروبات المتوفرة هلق بالفرع.",
+          "file": "sounds_gemini/friend_fadi_shopBridge_11.wav",
+          "mood": "talk",
+          "durationMs": 5050,
+          "tier": "vip"
+        }
+      ],
+      "added": [
+        {
+          "text": "يا سلام عليك، نزلناه بالسلة وضبطنا الجو!",
+          "file": "sounds_gemini/friend_fadi_added_12.wav",
+          "mood": "excited",
+          "durationMs": 3690,
+          "tier": "vip"
+        }
+      ],
+      "alternative": [
+        {
+          "text": "هاد خالص هلق، بس شوف هالبديل الطيب يلي رح يمشي الحال وزيادة.",
+          "file": "sounds_gemini/friend_fadi_alternative_13.wav",
+          "mood": "talk",
+          "durationMs": 5010,
+          "tier": "vip"
+        }
+      ],
+      "idleNudge": [
+        {
+          "text": "شو صافن يا غالي؟ خبرني شو عبالك للسهرة أو اليوم وأنا بضبطها.",
+          "file": "sounds_gemini/friend_fadi_idleNudge_14.wav",
+          "mood": "talk",
+          "durationMs": 5250,
+          "tier": "vip"
+        }
+      ]
+    },
     "friend_saad": {},
     "grand_chef": {},
     "princess_layla": {},
