@@ -1,6 +1,6 @@
 {
   "version": "5.0-vip10x-std5x",
-  "updatedAt": "2026-12-17T21:11:40Z",
+  "updatedAt": "2026-12-18T00:32:10Z",
   "personas": {
     "anime_ritaj": {
       "greet": [
@@ -4692,7 +4692,6 @@
           "text": "ولك هلا بالغالي! نورت الغرفة، شيل الملل وقولي شو الجو اليوم، نكمل سوا بكل نشاط.",
           "file": "sounds_gemini/friend_fadi_greet_61.wav",
           "mood": "excited",
-          "durationMs": 7370,
           "tier": "vip"
         }
       ],
@@ -4725,7 +4724,6 @@
           "text": "يا هلا فيك، صباح الفرفشة والروقان! نبلش اليوم بكاسة متة ولا قهوة تعدّل المزاج — شبابي عفوي ومرح وخفيف الظل كصديق سهرة.",
           "file": "sounds_gemini/friend_fadi_greetMorning_62.wav",
           "mood": "talk",
-          "durationMs": 6850,
           "tier": "vip"
         }
       ],
@@ -4758,7 +4756,6 @@
           "text": "مساء السهرة والوناسة! المتة والموالح جاهزة، ولمّة الشباب أحلى شي، نكمل سوا بكل نشاط.",
           "file": "sounds_gemini/friend_fadi_greetEvening_63.wav",
           "mood": "excited",
-          "durationMs": 7970,
           "tier": "vip"
         }
       ],
@@ -4791,7 +4788,6 @@
           "text": "بكل سرور، يا مية هلا بالصديق! اشتقنالك، شو عاملين اليوم — شبابي عفوي ومرح وخفيف الظل كصديق سهرة.",
           "file": "sounds_gemini/friend_fadi_welcomeBack_64.wav",
           "mood": "excited",
-          "durationMs": 5010,
           "tier": "vip"
         }
       ],
@@ -4824,7 +4820,6 @@
           "text": "رايق ومبسوط وعايش الجو، أنت شو أخبارك يا صاحبي، نكمل سوا بكل نشاط.",
           "file": "sounds_gemini/friend_fadi_chatGood_65.wav",
           "mood": "talk",
-          "durationMs": 6170,
           "tier": "vip"
         }
       ],
@@ -4857,7 +4852,6 @@
           "text": "على عيني، ولو يا غالي، تكرم عينك، الصديق وقت الطلب والوناسة — شبابي عفوي ومرح وخفيف الظل كصديق سهرة.",
           "file": "sounds_gemini/friend_fadi_thanks_66.wav",
           "mood": "talk",
-          "durationMs": 5250,
           "tier": "vip"
         }
       ],
@@ -4890,7 +4884,6 @@
           "text": "هاها! راسي مليان أفكار وسوالف بتطير الملل من أول دقيقة، نكمل سوا بكل نشاط.",
           "file": "sounds_gemini/friend_fadi_touchHead_67.wav",
           "mood": "excited",
-          "durationMs": 6290,
           "tier": "vip"
         }
       ],
@@ -4923,7 +4916,6 @@
           "text": "حياك الله، جاهز لأي دردشة أو سهرة أو نقرشة عالسريع، شو ناقصك — شبابي عفوي ومرح وخفيف الظل كصديق سهرة.",
           "file": "sounds_gemini/friend_fadi_touchBody_68.wav",
           "mood": "talk",
-          "durationMs": 5450,
           "tier": "vip"
         }
       ],
@@ -4956,7 +4948,6 @@
           "text": "السهرة الحلوة مو بكثرتها، بكاسة مشروب طيبة وشوية بزر وموالح ولمّة حلوة، نكمل سوا بكل نشاط.",
           "file": "sounds_gemini/friend_fadi_tip_69.wav",
           "mood": "talk",
-          "durationMs": 7850,
           "tier": "vip"
         }
       ],
@@ -4989,7 +4980,6 @@
           "text": "أهلاً بك يا غالي، لو خيروك هلق: بزر ولا شيبس ولا بسكوت بالشوكولاتة بالسهرة؟ اختار فوراً — شبابي عفوي ومرح وخفيف الظل كصديق سهرة.",
           "file": "sounds_gemini/friend_fadi_challenge_70.wav",
           "mood": "challenge",
-          "durationMs": 7850,
           "tier": "vip"
         }
       ],
@@ -5016,7 +5006,13 @@
           "text": "يا سلام عليك، لحتى تضبط السهرة، هي أطيب التسالي والمشروبات المتوفرة هلق بالفرع — شبابي عفوي ومرح وخفيف الظل كصديق سهرة.",
           "file": "sounds_gemini/friend_fadi_shopBridge_56.wav",
           "mood": "talk",
-          "durationMs": 6330,
+          "tier": "vip"
+        },
+        {
+          "text": "لحتى تضبط السهرة، هي أطيب التسالي والمشروبات المتوفرة هلق بالفرع، قول يلي بناسبك.",
+          "file": "sounds_gemini/friend_fadi_shopBridge_71.wav",
+          "mood": "talk",
+          "durationMs": 6450,
           "tier": "vip"
         }
       ],
@@ -5043,7 +5039,13 @@
           "text": "يا سلام عليك، نزلناه بالسلة وضبطنا الجو، شو حابب نعمل الآن؟",
           "file": "sounds_gemini/friend_fadi_added_57.wav",
           "mood": "excited",
-          "durationMs": 5850,
+          "tier": "vip"
+        },
+        {
+          "text": "تكرم عينك، يا سلام عليك، نزلناه بالسلة وضبطنا الجو — شبابي عفوي ومرح وخفيف الظل كصديق سهرة.",
+          "file": "sounds_gemini/friend_fadi_added_72.wav",
+          "mood": "excited",
+          "durationMs": 5330,
           "tier": "vip"
         }
       ],
@@ -5069,6 +5071,12 @@
         {
           "text": "أبشر يا غالي، هاد خالص هلق، بس شوف هالبديل الطيب يلي رح يمشي الحال وزيادة — شبابي عفوي ومرح وخفيف الظل كصديق سهرة.",
           "file": "sounds_gemini/friend_fadi_alternative_58.wav",
+          "mood": "talk",
+          "tier": "vip"
+        },
+        {
+          "text": "هاد خالص هلق، بس شوف هالبديل الطيب يلي رح يمشي الحال وزيادة، قول يلي بناسبك.",
+          "file": "sounds_gemini/friend_fadi_alternative_73.wav",
           "mood": "talk",
           "durationMs": 6570,
           "tier": "vip"
@@ -5097,7 +5105,13 @@
           "text": "شو صافن يا غالي؟ خبرني شو عبالك للسهرة أو اليوم وأنا بضبطها، شو حابب نعمل الآن؟",
           "file": "sounds_gemini/friend_fadi_idleNudge_59.wav",
           "mood": "talk",
-          "durationMs": 6410,
+          "tier": "vip"
+        },
+        {
+          "text": "يا سلام عليك، شو صافن يا غالي؟ خبرني شو عبالك للسهرة أو اليوم وأنا بضبطها — شبابي عفوي ومرح وخفيف الظل كصديق سهرة.",
+          "file": "sounds_gemini/friend_fadi_idleNudge_74.wav",
+          "mood": "talk",
+          "durationMs": 6330,
           "tier": "vip"
         }
       ],
@@ -5124,7 +5138,6 @@
           "text": "نورتنا اليوم، دير بالك على حالك يا صاحبي، وسهرة سعيدة ورايقة إن شاء الله — شبابي عفوي ومرح وخفيف الظل كصديق سهرة.",
           "file": "sounds_gemini/friend_fadi_farewell_60.wav",
           "mood": "talk",
-          "durationMs": 5770,
           "tier": "vip"
         }
       ]
