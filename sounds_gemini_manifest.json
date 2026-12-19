@@ -1,6 +1,6 @@
 {
   "version": "5.0-vip10x-std5x",
-  "updatedAt": "2026-12-18T22:46:11Z",
+  "updatedAt": "2026-12-19T02:07:20Z",
   "personas": {
     "anime_ritaj": {
       "greet": [
@@ -4960,7 +4960,6 @@
           "text": "ولو يا غالي، تكرم عينك، الصديق وقت الطلب والوناسة، وأنا جاهز أساعدك فوراً.",
           "file": "sounds_gemini/friend_fadi_thanks_111.wav",
           "mood": "talk",
-          "durationMs": 6290,
           "tier": "vip"
         }
       ],
@@ -5011,7 +5010,6 @@
           "text": "أبشر يا غالي، هاها! راسي مليان أفكار وسوالف بتطير الملل من أول دقيقة — شبابي عفوي ومرح وخفيف الظل كصديق سهرة.",
           "file": "sounds_gemini/friend_fadi_touchHead_112.wav",
           "mood": "excited",
-          "durationMs": 6610,
           "tier": "vip"
         }
       ],
@@ -5062,7 +5060,6 @@
           "text": "جاهز لأي دردشة أو سهرة أو نقرشة عالسريع، شو ناقصك، وأنا جاهز أساعدك فوراً.",
           "file": "sounds_gemini/friend_fadi_touchBody_113.wav",
           "mood": "talk",
-          "durationMs": 5370,
           "tier": "vip"
         }
       ],
@@ -5113,7 +5110,6 @@
           "text": "نورتنا اليوم، السهرة الحلوة مو بكثرتها، بكاسة مشروب طيبة وشوية بزر وموالح ولمّة حلوة — شبابي عفوي ومرح وخفيف الظل كصديق سهرة.",
           "file": "sounds_gemini/friend_fadi_tip_114.wav",
           "mood": "talk",
-          "durationMs": 7050,
           "tier": "vip"
         }
       ],
@@ -5158,6 +5154,13 @@
           "text": "بكل سرور، لو خيروك هلق: بزر ولا شيبس ولا بسكوت بالشوكولاتة بالسهرة؟ اختار فوراً — شبابي عفوي ومرح وخفيف الظل كصديق سهرة.",
           "file": "sounds_gemini/friend_fadi_challenge_100.wav",
           "mood": "challenge",
+          "tier": "vip"
+        },
+        {
+          "text": "لو خيروك هلق: بزر ولا شيبس ولا بسكوت بالشوكولاتة بالسهرة؟ اختار فوراً، خلينا نرتبها على رواق.",
+          "file": "sounds_gemini/friend_fadi_challenge_115.wav",
+          "mood": "challenge",
+          "durationMs": 7890,
           "tier": "vip"
         }
       ],
