@@ -1,6 +1,6 @@
 {
   "version": "5.0-vip10x-std5x",
-  "updatedAt": "2026-12-19T18:23:49Z",
+  "updatedAt": "2026-12-19T22:06:03Z",
   "personas": {
     "anime_ritaj": {
       "greet": [
@@ -4846,7 +4846,6 @@
           "text": "على عيني، مساء السهرة والوناسة! المتة والموالح جاهزة، ولمّة الشباب أحلى شي — شبابي عفوي ومرح وخفيف الظل كصديق سهرة.",
           "file": "sounds_gemini/friend_fadi_greetEvening_138.wav",
           "mood": "excited",
-          "durationMs": 6570,
           "tier": "vip"
         }
       ],
@@ -4909,7 +4908,6 @@
           "text": "يا مية هلا بالصديق! اشتقنالك، شو عاملين اليوم، نكمل سوا بكل نشاط.",
           "file": "sounds_gemini/friend_fadi_welcomeBack_139.wav",
           "mood": "excited",
-          "durationMs": 5810,
           "tier": "vip"
         }
       ],
@@ -4972,7 +4970,6 @@
           "text": "حياك الله، رايق ومبسوط وعايش الجو، أنت شو أخبارك يا صاحبي — شبابي عفوي ومرح وخفيف الظل كصديق سهرة.",
           "file": "sounds_gemini/friend_fadi_chatGood_140.wav",
           "mood": "talk",
-          "durationMs": 5170,
           "tier": "vip"
         }
       ],
@@ -5029,14 +5026,12 @@
           "text": "تكرم عينك، ولو يا غالي، تكرم عينك، الصديق وقت الطلب والوناسة — شبابي عفوي ومرح وخفيف الظل كصديق سهرة.",
           "file": "sounds_gemini/friend_fadi_thanks_126.wav",
           "mood": "talk",
-          "durationMs": 5850,
           "tier": "vip"
         },
         {
           "text": "ولو يا غالي، تكرم عينك، الصديق وقت الطلب والوناسة، نكمل سوا بكل نشاط.",
           "file": "sounds_gemini/friend_fadi_thanks_141.wav",
           "mood": "talk",
-          "durationMs": 6970,
           "tier": "vip"
         }
       ],
@@ -5099,7 +5094,6 @@
           "text": "أهلاً بك يا غالي، هاها! راسي مليان أفكار وسوالف بتطير الملل من أول دقيقة — شبابي عفوي ومرح وخفيف الظل كصديق سهرة.",
           "file": "sounds_gemini/friend_fadi_touchHead_142.wav",
           "mood": "excited",
-          "durationMs": 6690,
           "tier": "vip"
         }
       ],
@@ -5162,7 +5156,6 @@
           "text": "جاهز لأي دردشة أو سهرة أو نقرشة عالسريع، شو ناقصك، قول يلي بناسبك.",
           "file": "sounds_gemini/friend_fadi_touchBody_143.wav",
           "mood": "talk",
-          "durationMs": 6130,
           "tier": "vip"
         }
       ],
@@ -5225,7 +5218,6 @@
           "text": "تكرم عينك، السهرة الحلوة مو بكثرتها، بكاسة مشروب طيبة وشوية بزر وموالح ولمّة حلوة — شبابي عفوي ومرح وخفيف الظل كصديق سهرة.",
           "file": "sounds_gemini/friend_fadi_tip_144.wav",
           "mood": "talk",
-          "durationMs": 7570,
           "tier": "vip"
         }
       ],
@@ -5288,7 +5280,6 @@
           "text": "لو خيروك هلق: بزر ولا شيبس ولا بسكوت بالشوكولاتة بالسهرة؟ اختار فوراً، قول يلي بناسبك.",
           "file": "sounds_gemini/friend_fadi_challenge_145.wav",
           "mood": "challenge",
-          "durationMs": 6850,
           "tier": "vip"
         }
       ],
@@ -5351,7 +5342,6 @@
           "text": "يا سلام عليك، لحتى تضبط السهرة، هي أطيب التسالي والمشروبات المتوفرة هلق بالفرع — شبابي عفوي ومرح وخفيف الظل كصديق سهرة.",
           "file": "sounds_gemini/friend_fadi_shopBridge_146.wav",
           "mood": "talk",
-          "durationMs": 6250,
           "tier": "vip"
         }
       ],
@@ -5414,7 +5404,6 @@
           "text": "يا سلام عليك، نزلناه بالسلة وضبطنا الجو، قول يلي بناسبك.",
           "file": "sounds_gemini/friend_fadi_added_147.wav",
           "mood": "excited",
-          "durationMs": 5090,
           "tier": "vip"
         }
       ],
@@ -5477,7 +5466,6 @@
           "text": "أبشر يا غالي، هاد خالص هلق، بس شوف هالبديل الطيب يلي رح يمشي الحال وزيادة — شبابي عفوي ومرح وخفيف الظل كصديق سهرة.",
           "file": "sounds_gemini/friend_fadi_alternative_148.wav",
           "mood": "talk",
-          "durationMs": 6170,
           "tier": "vip"
         }
       ],
@@ -5540,7 +5528,6 @@
           "text": "شو صافن يا غالي؟ خبرني شو عبالك للسهرة أو اليوم وأنا بضبطها، قول يلي بناسبك.",
           "file": "sounds_gemini/friend_fadi_idleNudge_149.wav",
           "mood": "talk",
-          "durationMs": 6290,
           "tier": "vip"
         }
       ],
@@ -5603,7 +5590,6 @@
           "text": "نورتنا اليوم، دير بالك على حالك يا صاحبي، وسهرة سعيدة ورايقة إن شاء الله — شبابي عفوي ومرح وخفيف الظل كصديق سهرة.",
           "file": "sounds_gemini/friend_fadi_farewell_150.wav",
           "mood": "talk",
-          "durationMs": 5850,
           "tier": "vip"
         }
       ]
@@ -5614,7 +5600,123 @@
           "text": "أهلاً بك يا أخي الكريم، نورت الغرفة، كيف كان يومك؟",
           "file": "sounds_gemini/friend_saad_greet_1.wav",
           "mood": "talk",
+          "tier": "vip"
+        }
+      ],
+      "greetMorning": [
+        {
+          "text": "صباح الخير والبركة، ابدأ يومك بالذكر والنية الطيبة والرزق الحلال.",
+          "file": "sounds_gemini/friend_saad_greetMorning_2.wav",
+          "mood": "talk",
+          "durationMs": 6450,
+          "tier": "vip"
+        }
+      ],
+      "greetEvening": [
+        {
+          "text": "مساء السكينة والطمأنينة، وقت أذكار المساء والراحة الهادئة.",
+          "file": "sounds_gemini/friend_saad_greetEvening_3.wav",
+          "mood": "talk",
+          "durationMs": 5530,
+          "tier": "vip"
+        }
+      ],
+      "welcomeBack": [
+        {
+          "text": "حياك الله يا صديقي، يسعدني وجودك معنا من جديد.",
+          "file": "sounds_gemini/friend_saad_welcomeBack_4.wav",
+          "mood": "talk",
+          "durationMs": 4170,
+          "tier": "vip"
+        }
+      ],
+      "chatGood": [
+        {
+          "text": "الحمد لله بخير وطمأنينة، كيف أقدر أساعدك أو أونسك اليوم؟",
+          "file": "sounds_gemini/friend_saad_chatGood_5.wav",
+          "mood": "talk",
+          "durationMs": 5490,
+          "tier": "vip"
+        }
+      ],
+      "thanks": [
+        {
+          "text": "العفو يا غالي، بارك الله فيك ويسعدني دائماً خدمتك.",
+          "file": "sounds_gemini/friend_saad_thanks_6.wav",
+          "mood": "talk",
+          "durationMs": 4970,
+          "tier": "vip"
+        }
+      ],
+      "touchHead": [
+        {
+          "text": "الهدوء والصدق في الكلمة والعمل من أجمل ما يميّز الإنسان.",
+          "file": "sounds_gemini/friend_saad_touchHead_7.wav",
+          "mood": "talk",
+          "durationMs": 5530,
+          "tier": "vip"
+        }
+      ],
+      "touchBody": [
+        {
+          "text": "خذ راحتك على مهلك يا صديقي، أنا معك بكل ود واحترام.",
+          "file": "sounds_gemini/friend_saad_touchBody_8.wav",
+          "mood": "talk",
           "durationMs": 5090,
+          "tier": "vip"
+        }
+      ],
+      "tip": [
+        {
+          "text": "التسوق بهدوء وكتابة الأولويات قبل الطلب بيوفر عليك وقت وميزانية.",
+          "file": "sounds_gemini/friend_saad_tip_9.wav",
+          "mood": "talk",
+          "durationMs": 6770,
+          "tier": "vip"
+        }
+      ],
+      "challenge": [
+        {
+          "text": "سؤال أخوي: شو أكتر مشروب دافئ بيريح بالك بعد يوم طويل؟",
+          "file": "sounds_gemini/friend_saad_challenge_10.wav",
+          "mood": "challenge",
+          "durationMs": 5610,
+          "tier": "vip"
+        }
+      ],
+      "shopBridge": [
+        {
+          "text": "بكل صدق، هي خيارات متوفرة حالياً في متجر معاذ لتختار الأنسب.",
+          "file": "sounds_gemini/friend_saad_shopBridge_11.wav",
+          "mood": "talk",
+          "durationMs": 6010,
+          "tier": "vip"
+        }
+      ],
+      "added": [
+        {
+          "text": "تمام يا صديقي، أضفت الصنف للسلة بكل هدوء، نكمل؟",
+          "file": "sounds_gemini/friend_saad_added_12.wav",
+          "mood": "talk",
+          "durationMs": 5010,
+          "tier": "vip"
+        }
+      ],
+      "alternative": [
+        {
+          "text": "الصنف المطلوب غير متوفر حالياً، وهذا بديل قريب متوفر.",
+          "file": "sounds_gemini/friend_saad_alternative_13.wav",
+          "mood": "talk",
+          "durationMs": 5650,
+          "tier": "vip"
+        }
+      ],
+      "idleNudge": [
+        {
+          "text": "خذ وقتك ولا تستعجل، إذا ناقصك شي للبيت أو السهرة أنا جاهز.",
+          "file": "sounds_gemini/friend_saad_idleNudge_14.wav",
+          "mood": "talk",
+          "durationMs": 6250,
           "tier": "vip"
         }
       ]
