@@ -1,6 +1,6 @@
 {
   "version": "5.0-vip10x-std5x",
-  "updatedAt": "2026-12-22T00:31:53Z",
+  "updatedAt": "2026-12-22T07:31:35Z",
   "personas": {
     "anime_ritaj": {
       "greet": [
@@ -5636,7 +5636,13 @@
           "text": "أهلاً بك يا أخي الكريم، نورت الغرفة، كيف كان يومك، شو رأيك نبدأ هلق؟",
           "file": "sounds_gemini/friend_saad_greet_91.wav",
           "mood": "talk",
-          "durationMs": 7130,
+          "tier": "vip"
+        },
+        {
+          "text": "أهلاً بك يا غالي، أهلاً بك يا أخي الكريم، نورت الغرفة، كيف كان يومك — ذكري متزن وصادق وهادئ وأخوي.",
+          "file": "sounds_gemini/friend_saad_greet_106.wav",
+          "mood": "talk",
+          "durationMs": 6210,
           "tier": "vip"
         }
       ],
@@ -5681,7 +5687,13 @@
           "text": "يا سلام عليك، صباح الخير والبركة، ابدأ يومك بالذكر والنية الطيبة والرزق الحلال — ذكري متزن وصادق وهادئ وأخوي.",
           "file": "sounds_gemini/friend_saad_greetMorning_92.wav",
           "mood": "talk",
-          "durationMs": 7810,
+          "tier": "vip"
+        },
+        {
+          "text": "صباح الخير والبركة، ابدأ يومك بالذكر والنية الطيبة والرزق الحلال، وأنا جاهز أساعدك فوراً.",
+          "file": "sounds_gemini/friend_saad_greetMorning_107.wav",
+          "mood": "talk",
+          "durationMs": 8170,
           "tier": "vip"
         }
       ],
@@ -5726,7 +5738,13 @@
           "text": "مساء السكينة والطمأنينة، وقت أذكار المساء والراحة الهادئة، شو رأيك نبدأ هلق؟",
           "file": "sounds_gemini/friend_saad_greetEvening_93.wav",
           "mood": "talk",
-          "durationMs": 7770,
+          "tier": "vip"
+        },
+        {
+          "text": "تكرم عينك، مساء السكينة والطمأنينة، وقت أذكار المساء والراحة الهادئة — ذكري متزن وصادق وهادئ وأخوي.",
+          "file": "sounds_gemini/friend_saad_greetEvening_108.wav",
+          "mood": "talk",
+          "durationMs": 7850,
           "tier": "vip"
         }
       ],
@@ -5771,7 +5789,13 @@
           "text": "أبشر يا غالي، حياك الله يا صديقي، يسعدني وجودك معنا من جديد — ذكري متزن وصادق وهادئ وأخوي.",
           "file": "sounds_gemini/friend_saad_welcomeBack_94.wav",
           "mood": "talk",
-          "durationMs": 5970,
+          "tier": "vip"
+        },
+        {
+          "text": "حياك الله يا صديقي، يسعدني وجودك معنا من جديد، وأنا جاهز أساعدك فوراً.",
+          "file": "sounds_gemini/friend_saad_welcomeBack_109.wav",
+          "mood": "talk",
+          "durationMs": 5850,
           "tier": "vip"
         }
       ],
@@ -5816,7 +5840,13 @@
           "text": "الحمد لله بخير وطمأنينة، كيف أقدر أساعدك أو أونسك اليوم، شو رأيك نبدأ هلق؟",
           "file": "sounds_gemini/friend_saad_chatGood_95.wav",
           "mood": "talk",
-          "durationMs": 6930,
+          "tier": "vip"
+        },
+        {
+          "text": "يا سلام عليك، الحمد لله بخير وطمأنينة، كيف أقدر أساعدك أو أونسك اليوم — ذكري متزن وصادق وهادئ وأخوي.",
+          "file": "sounds_gemini/friend_saad_chatGood_110.wav",
+          "mood": "talk",
+          "durationMs": 6850,
           "tier": "vip"
         }
       ],
@@ -5860,6 +5890,12 @@
         {
           "text": "نورتنا اليوم، العفو يا غالي، بارك الله فيك ويسعدني دائماً خدمتك — ذكري متزن وصادق وهادئ وأخوي.",
           "file": "sounds_gemini/friend_saad_thanks_96.wav",
+          "mood": "talk",
+          "tier": "vip"
+        },
+        {
+          "text": "العفو يا غالي، بارك الله فيك ويسعدني دائماً خدمتك، وأنا جاهز أساعدك فوراً.",
+          "file": "sounds_gemini/friend_saad_thanks_111.wav",
           "mood": "talk",
           "durationMs": 6930,
           "tier": "vip"
@@ -5906,7 +5942,13 @@
           "text": "الهدوء والصدق في الكلمة والعمل من أجمل ما يميّز الإنسان، خبرني شو ببالك؟",
           "file": "sounds_gemini/friend_saad_touchHead_97.wav",
           "mood": "talk",
-          "durationMs": 6850,
+          "tier": "vip"
+        },
+        {
+          "text": "أبشر يا غالي، الهدوء والصدق في الكلمة والعمل من أجمل ما يميّز الإنسان — ذكري متزن وصادق وهادئ وأخوي.",
+          "file": "sounds_gemini/friend_saad_touchHead_112.wav",
+          "mood": "talk",
+          "durationMs": 7250,
           "tier": "vip"
         }
       ],
@@ -5951,7 +5993,13 @@
           "text": "يا هلا فيك، خذ راحتك على مهلك يا صديقي، أنا معك بكل ود واحترام — ذكري متزن وصادق وهادئ وأخوي.",
           "file": "sounds_gemini/friend_saad_touchBody_98.wav",
           "mood": "talk",
-          "durationMs": 6370,
+          "tier": "vip"
+        },
+        {
+          "text": "خذ راحتك على مهلك يا صديقي، أنا معك بكل ود واحترام، وأنا جاهز أساعدك فوراً.",
+          "file": "sounds_gemini/friend_saad_touchBody_113.wav",
+          "mood": "talk",
+          "durationMs": 7250,
           "tier": "vip"
         }
       ],
@@ -5996,7 +6044,13 @@
           "text": "التسوق بهدوء وكتابة الأولويات قبل الطلب بيوفر عليك وقت وميزانية، خبرني شو ببالك؟",
           "file": "sounds_gemini/friend_saad_tip_99.wav",
           "mood": "talk",
-          "durationMs": 8530,
+          "tier": "vip"
+        },
+        {
+          "text": "نورتنا اليوم، التسوق بهدوء وكتابة الأولويات قبل الطلب بيوفر عليك وقت وميزانية — ذكري متزن وصادق وهادئ وأخوي.",
+          "file": "sounds_gemini/friend_saad_tip_114.wav",
+          "mood": "talk",
+          "durationMs": 8010,
           "tier": "vip"
         }
       ],
@@ -6041,7 +6095,13 @@
           "text": "بكل سرور، سؤال أخوي: شو أكتر مشروب دافئ بيريح بالك بعد يوم طويل — ذكري متزن وصادق وهادئ وأخوي.",
           "file": "sounds_gemini/friend_saad_challenge_100.wav",
           "mood": "challenge",
-          "durationMs": 6010,
+          "tier": "vip"
+        },
+        {
+          "text": "سؤال أخوي: شو أكتر مشروب دافئ بيريح بالك بعد يوم طويل، خلينا نرتبها على رواق.",
+          "file": "sounds_gemini/friend_saad_challenge_115.wav",
+          "mood": "challenge",
+          "durationMs": 7210,
           "tier": "vip"
         }
       ],
@@ -6086,7 +6146,13 @@
           "text": "بكل صدق، هي خيارات متوفرة حالياً في متجر معاذ لتختار الأنسب، خبرني شو ببالك؟",
           "file": "sounds_gemini/friend_saad_shopBridge_101.wav",
           "mood": "talk",
-          "durationMs": 8130,
+          "tier": "vip"
+        },
+        {
+          "text": "يا هلا فيك، بكل صدق، هي خيارات متوفرة حالياً في متجر معاذ لتختار الأنسب — ذكري متزن وصادق وهادئ وأخوي.",
+          "file": "sounds_gemini/friend_saad_shopBridge_116.wav",
+          "mood": "talk",
+          "durationMs": 7050,
           "tier": "vip"
         }
       ],
@@ -6131,7 +6197,13 @@
           "text": "على عيني، تمام يا صديقي، أضفت الصنف للسلة بكل هدوء، نكمل — ذكري متزن وصادق وهادئ وأخوي.",
           "file": "sounds_gemini/friend_saad_added_102.wav",
           "mood": "talk",
-          "durationMs": 5730,
+          "tier": "vip"
+        },
+        {
+          "text": "تمام يا صديقي، أضفت الصنف للسلة بكل هدوء، نكمل، خلينا نرتبها على رواق.",
+          "file": "sounds_gemini/friend_saad_added_117.wav",
+          "mood": "talk",
+          "durationMs": 6850,
           "tier": "vip"
         }
       ],
@@ -6176,7 +6248,13 @@
           "text": "الصنف المطلوب غير متوفر حالياً، وهذا بديل قريب متوفر، خبرني شو ببالك؟",
           "file": "sounds_gemini/friend_saad_alternative_103.wav",
           "mood": "talk",
-          "durationMs": 7170,
+          "tier": "vip"
+        },
+        {
+          "text": "بكل سرور، الصنف المطلوب غير متوفر حالياً، وهذا بديل قريب متوفر — ذكري متزن وصادق وهادئ وأخوي.",
+          "file": "sounds_gemini/friend_saad_alternative_118.wav",
+          "mood": "talk",
+          "durationMs": 6650,
           "tier": "vip"
         }
       ],
@@ -6215,7 +6293,13 @@
           "text": "خذ وقتك ولا تستعجل، إذا ناقصك شي للبيت أو السهرة أنا جاهز، شو رأيك نبدأ هلق؟",
           "file": "sounds_gemini/friend_saad_idleNudge_89.wav",
           "mood": "talk",
-          "durationMs": 7370,
+          "tier": "vip"
+        },
+        {
+          "text": "حياك الله، خذ وقتك ولا تستعجل، إذا ناقصك شي للبيت أو السهرة أنا جاهز — ذكري متزن وصادق وهادئ وأخوي.",
+          "file": "sounds_gemini/friend_saad_idleNudge_104.wav",
+          "mood": "talk",
+          "durationMs": 6410,
           "tier": "vip"
         }
       ],
@@ -6254,7 +6338,13 @@
           "text": "تكرم عينك، في أمان الله وحفظه يا صديقي، نتمنى لك كل الخير والبركة — ذكري متزن وصادق وهادئ وأخوي.",
           "file": "sounds_gemini/friend_saad_farewell_90.wav",
           "mood": "talk",
-          "durationMs": 6570,
+          "tier": "vip"
+        },
+        {
+          "text": "في أمان الله وحفظه يا صديقي، نتمنى لك كل الخير والبركة، خبرني شو ببالك؟",
+          "file": "sounds_gemini/friend_saad_farewell_105.wav",
+          "mood": "talk",
+          "durationMs": 7050,
           "tier": "vip"
         }
       ]
