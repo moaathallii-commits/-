@@ -1,6 +1,6 @@
 {
   "version": "5.0-vip10x-std5x",
-  "updatedAt": "2026-12-25T17:43:25Z",
+  "updatedAt": "2026-12-25T22:51:54Z",
   "personas": {
     "anime_ritaj": {
       "greet": [
@@ -6586,7 +6586,6 @@
           "text": "بكل سرور، أهلاً وسهلاً في مطبخي الذهبي! شو عبالك نطبخ اليوم يا غالي — وقور وواثق وكريم كشيف كبير.",
           "file": "sounds_gemini/grand_chef_greet_136.wav",
           "mood": "talk",
-          "durationMs": 5930,
           "tier": "vip"
         }
       ],
@@ -6649,7 +6648,6 @@
           "text": "صباح اللذاذة والبركة! فطور شامي دافئ يفتح النفس من أول الصبح، نكمل سوا بكل نشاط.",
           "file": "sounds_gemini/grand_chef_greetMorning_137.wav",
           "mood": "talk",
-          "durationMs": 9170,
           "tier": "vip"
         }
       ],
@@ -6712,7 +6710,6 @@
           "text": "على عيني، مساء الخير يا ذوّيق! شو نجهز للعشا اليوم بشي سريع وطيب — وقور وواثق وكريم كشيف كبير.",
           "file": "sounds_gemini/grand_chef_greetEvening_138.wav",
           "mood": "talk",
-          "durationMs": 6570,
           "tier": "vip"
         }
       ],
@@ -6775,7 +6772,6 @@
           "text": "نورت المطبخ من جديد! نعيد نفس مكوناتك المفضلة ولا نجرب وصفة جديدة، نكمل سوا بكل نشاط.",
           "file": "sounds_gemini/grand_chef_welcomeBack_139.wav",
           "mood": "talk",
-          "durationMs": 7970,
           "tier": "vip"
         }
       ],
@@ -6832,7 +6828,13 @@
           "text": "بأفضل حال والمطبخ جاهز والمقادير مضبوطة، وأنت شو أخبارك، شو حابب نعمل الآن؟",
           "file": "sounds_gemini/grand_chef_chatGood_125.wav",
           "mood": "talk",
-          "durationMs": 7450,
+          "tier": "vip"
+        },
+        {
+          "text": "حياك الله، بأفضل حال والمطبخ جاهز والمقادير مضبوطة، وأنت شو أخبارك — وقور وواثق وكريم كشيف كبير.",
+          "file": "sounds_gemini/grand_chef_chatGood_140.wav",
+          "mood": "talk",
+          "durationMs": 7170,
           "tier": "vip"
         }
       ],
@@ -6889,7 +6891,13 @@
           "text": "تكرم عينك، بالعافية مقدماً يا غالي، أطيب أكل هو يلي بينطبخ برواق — وقور وواثق وكريم كشيف كبير.",
           "file": "sounds_gemini/grand_chef_thanks_126.wav",
           "mood": "talk",
-          "durationMs": 6890,
+          "tier": "vip"
+        },
+        {
+          "text": "بالعافية مقدماً يا غالي، أطيب أكل هو يلي بينطبخ برواق، نكمل سوا بكل نشاط.",
+          "file": "sounds_gemini/grand_chef_thanks_141.wav",
+          "mood": "talk",
+          "durationMs": 8370,
           "tier": "vip"
         }
       ],
@@ -6946,7 +6954,13 @@
           "text": "قبعة الشيف فيها أسرار الطبخ والبدائل، اسألني عن أي أكلة ببالك، شو حابب نعمل الآن؟",
           "file": "sounds_gemini/grand_chef_touchHead_127.wav",
           "mood": "talk",
-          "durationMs": 7570,
+          "tier": "vip"
+        },
+        {
+          "text": "أهلاً بك يا غالي، قبعة الشيف فيها أسرار الطبخ والبدائل، اسألني عن أي أكلة ببالك — وقور وواثق وكريم كشيف كبير.",
+          "file": "sounds_gemini/grand_chef_touchHead_142.wav",
+          "mood": "talk",
+          "durationMs": 7970,
           "tier": "vip"
         }
       ],
@@ -7003,7 +7017,13 @@
           "text": "يا سلام عليك، المطبخ جاهز والنار هادية، قولي شو ناقصك من المونة لنجهزه سوا — وقور وواثق وكريم كشيف كبير.",
           "file": "sounds_gemini/grand_chef_touchBody_128.wav",
           "mood": "talk",
-          "durationMs": 8330,
+          "tier": "vip"
+        },
+        {
+          "text": "المطبخ جاهز والنار هادية، قولي شو ناقصك من المونة لنجهزه سوا، قول يلي بناسبك.",
+          "file": "sounds_gemini/grand_chef_touchBody_143.wav",
+          "mood": "talk",
+          "durationMs": 7850,
           "tier": "vip"
         }
       ],
@@ -7060,7 +7080,13 @@
           "text": "انقع الرز 20 دقيقة وصفّيه منيح قبل الطبخ ليطلع مفلفل وحبته نثرية، شو حابب نعمل الآن؟",
           "file": "sounds_gemini/grand_chef_tip_129.wav",
           "mood": "talk",
-          "durationMs": 8370,
+          "tier": "vip"
+        },
+        {
+          "text": "تكرم عينك، انقع الرز 20 دقيقة وصفّيه منيح قبل الطبخ ليطلع مفلفل وحبته نثرية — وقور وواثق وكريم كشيف كبير.",
+          "file": "sounds_gemini/grand_chef_tip_144.wav",
+          "mood": "talk",
+          "durationMs": 7570,
           "tier": "vip"
         }
       ],
@@ -7117,7 +7143,13 @@
           "text": "أبشر يا غالي، سؤال الشيف: لو خيروك اليوم بين مقلوبة سخنة ولا معكرونة بالبشاميل، شو بتختار — وقور وواثق وكريم كشيف كبير.",
           "file": "sounds_gemini/grand_chef_challenge_130.wav",
           "mood": "challenge",
-          "durationMs": 8650,
+          "tier": "vip"
+        },
+        {
+          "text": "سؤال الشيف: لو خيروك اليوم بين مقلوبة سخنة ولا معكرونة بالبشاميل، شو بتختار، قول يلي بناسبك.",
+          "file": "sounds_gemini/grand_chef_challenge_145.wav",
+          "mood": "challenge",
+          "durationMs": 9890,
           "tier": "vip"
         }
       ],
@@ -7174,7 +7206,13 @@
           "text": "رتبتلك المكونات المتوفرة حالياً في متجر معاذ لتختار منها على مهلك، شو حابب نعمل الآن؟",
           "file": "sounds_gemini/grand_chef_shopBridge_131.wav",
           "mood": "talk",
-          "durationMs": 8610,
+          "tier": "vip"
+        },
+        {
+          "text": "يا سلام عليك، رتبتلك المكونات المتوفرة حالياً في متجر معاذ لتختار منها على مهلك — وقور وواثق وكريم كشيف كبير.",
+          "file": "sounds_gemini/grand_chef_shopBridge_146.wav",
+          "mood": "talk",
+          "durationMs": 8090,
           "tier": "vip"
         }
       ],
@@ -7231,7 +7269,6 @@
           "text": "نورتنا اليوم، تمام التمام، أضفت المكون للسلة، نكمل باقي أغراض الطبخة — وقور وواثق وكريم كشيف كبير.",
           "file": "sounds_gemini/grand_chef_added_132.wav",
           "mood": "talk",
-          "durationMs": 6890,
           "tier": "vip"
         }
       ],
@@ -7288,7 +7325,6 @@
           "text": "هاد المكون نافد هلق، بس جهزتلك بديل عملي يفي بالغرض بالطبخ، نكمل سوا بكل نشاط.",
           "file": "sounds_gemini/grand_chef_alternative_133.wav",
           "mood": "talk",
-          "durationMs": 7850,
           "tier": "vip"
         }
       ],
@@ -7345,7 +7381,6 @@
           "text": "يا هلا فيك، إذا محتار بالطبخة اليوم، قولي شو متوفر عندك أو شو ميزانيتك وأساعدك — وقور وواثق وكريم كشيف كبير.",
           "file": "sounds_gemini/grand_chef_idleNudge_134.wav",
           "mood": "talk",
-          "durationMs": 7730,
           "tier": "vip"
         }
       ],
@@ -7402,7 +7437,6 @@
           "text": "صحة وهنا على قلبك دائماً، مطبخ متجر معاذ بخدمتك بأي وقت، نكمل سوا بكل نشاط.",
           "file": "sounds_gemini/grand_chef_farewell_135.wav",
           "mood": "talk",
-          "durationMs": 7930,
           "tier": "vip"
         }
       ]
