@@ -1,6 +1,6 @@
 {
   "version": "5.0-vip10x-std5x",
-  "updatedAt": "2026-12-25T22:51:54Z",
+  "updatedAt": "2026-12-26T02:58:35Z",
   "personas": {
     "anime_ritaj": {
       "greet": [
@@ -6834,7 +6834,6 @@
           "text": "حياك الله، بأفضل حال والمطبخ جاهز والمقادير مضبوطة، وأنت شو أخبارك — وقور وواثق وكريم كشيف كبير.",
           "file": "sounds_gemini/grand_chef_chatGood_140.wav",
           "mood": "talk",
-          "durationMs": 7170,
           "tier": "vip"
         }
       ],
@@ -6897,7 +6896,6 @@
           "text": "بالعافية مقدماً يا غالي، أطيب أكل هو يلي بينطبخ برواق، نكمل سوا بكل نشاط.",
           "file": "sounds_gemini/grand_chef_thanks_141.wav",
           "mood": "talk",
-          "durationMs": 8370,
           "tier": "vip"
         }
       ],
@@ -6960,7 +6958,6 @@
           "text": "أهلاً بك يا غالي، قبعة الشيف فيها أسرار الطبخ والبدائل، اسألني عن أي أكلة ببالك — وقور وواثق وكريم كشيف كبير.",
           "file": "sounds_gemini/grand_chef_touchHead_142.wav",
           "mood": "talk",
-          "durationMs": 7970,
           "tier": "vip"
         }
       ],
@@ -7023,7 +7020,6 @@
           "text": "المطبخ جاهز والنار هادية، قولي شو ناقصك من المونة لنجهزه سوا، قول يلي بناسبك.",
           "file": "sounds_gemini/grand_chef_touchBody_143.wav",
           "mood": "talk",
-          "durationMs": 7850,
           "tier": "vip"
         }
       ],
@@ -7086,7 +7082,6 @@
           "text": "تكرم عينك، انقع الرز 20 دقيقة وصفّيه منيح قبل الطبخ ليطلع مفلفل وحبته نثرية — وقور وواثق وكريم كشيف كبير.",
           "file": "sounds_gemini/grand_chef_tip_144.wav",
           "mood": "talk",
-          "durationMs": 7570,
           "tier": "vip"
         }
       ],
@@ -7149,7 +7144,6 @@
           "text": "سؤال الشيف: لو خيروك اليوم بين مقلوبة سخنة ولا معكرونة بالبشاميل، شو بتختار، قول يلي بناسبك.",
           "file": "sounds_gemini/grand_chef_challenge_145.wav",
           "mood": "challenge",
-          "durationMs": 9890,
           "tier": "vip"
         }
       ],
@@ -7212,7 +7206,6 @@
           "text": "يا سلام عليك، رتبتلك المكونات المتوفرة حالياً في متجر معاذ لتختار منها على مهلك — وقور وواثق وكريم كشيف كبير.",
           "file": "sounds_gemini/grand_chef_shopBridge_146.wav",
           "mood": "talk",
-          "durationMs": 8090,
           "tier": "vip"
         }
       ],
