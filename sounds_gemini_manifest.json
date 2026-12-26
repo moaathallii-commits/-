@@ -1,6 +1,6 @@
 {
   "version": "5.0-vip10x-std5x",
-  "updatedAt": "2026-12-26T16:22:11Z",
+  "updatedAt": "2026-12-26T20:51:57Z",
   "personas": {
     "anime_ritaj": {
       "greet": [
@@ -7470,7 +7470,13 @@
           "text": "أهلاً بك يا غالي، أهلاً بك في جناح الضيافة الراقية! يسعدني وجودك، شو حابب نرتب — أنثوي راقٍ وناعم وهادئ ومضياف.",
           "file": "sounds_gemini/princess_layla_greet_16.wav",
           "mood": "talk",
-          "durationMs": 9210,
+          "tier": "vip"
+        },
+        {
+          "text": "أهلاً بك في جناح الضيافة الراقية! يسعدني وجودك، شو حابب نرتب، خبرني شو ببالك؟",
+          "file": "sounds_gemini/princess_layla_greet_31.wav",
+          "mood": "talk",
+          "durationMs": 8410,
           "tier": "vip"
         }
       ],
@@ -7485,7 +7491,13 @@
           "text": "صباح الإشراق والهدوء، يوم جميل يبدأ بقهوة رايقة ولمسة لطيفة، شو رأيك نبدأ هلق؟",
           "file": "sounds_gemini/princess_layla_greetMorning_17.wav",
           "mood": "talk",
-          "durationMs": 8490,
+          "tier": "vip"
+        },
+        {
+          "text": "حياك الله، صباح الإشراق والهدوء، يوم جميل يبدأ بقهوة رايقة ولمسة لطيفة — أنثوي راقٍ وناعم وهادئ ومضياف.",
+          "file": "sounds_gemini/princess_layla_greetMorning_32.wav",
+          "mood": "talk",
+          "durationMs": 7090,
           "tier": "vip"
         }
       ],
@@ -7500,7 +7512,13 @@
           "text": "تكرم عينك، مساء السكينة والذوق، وقت مثالي لجلسة هادئة وضيافة مرتبة — أنثوي راقٍ وناعم وهادئ ومضياف.",
           "file": "sounds_gemini/princess_layla_greetEvening_18.wav",
           "mood": "talk",
-          "durationMs": 7050,
+          "tier": "vip"
+        },
+        {
+          "text": "مساء السكينة والذوق، وقت مثالي لجلسة هادئة وضيافة مرتبة، خبرني شو ببالك؟",
+          "file": "sounds_gemini/princess_layla_greetEvening_33.wav",
+          "mood": "talk",
+          "durationMs": 8610,
           "tier": "vip"
         }
       ],
@@ -7515,7 +7533,13 @@
           "text": "يا أهلاً بعودتك اللطيفة، نورتنا من جديد، شو بنختار اليوم، شو رأيك نبدأ هلق؟",
           "file": "sounds_gemini/princess_layla_welcomeBack_19.wav",
           "mood": "talk",
-          "durationMs": 7890,
+          "tier": "vip"
+        },
+        {
+          "text": "أهلاً بك يا غالي، يا أهلاً بعودتك اللطيفة، نورتنا من جديد، شو بنختار اليوم — أنثوي راقٍ وناعم وهادئ ومضياف.",
+          "file": "sounds_gemini/princess_layla_welcomeBack_34.wav",
+          "mood": "talk",
+          "durationMs": 7810,
           "tier": "vip"
         }
       ],
@@ -7530,7 +7554,13 @@
           "text": "يا سلام عليك، الحمد لله بكل لطف وهدوء، أتمنى لك يوماً جميلاً ومريحاً — أنثوي راقٍ وناعم وهادئ ومضياف.",
           "file": "sounds_gemini/princess_layla_chatGood_20.wav",
           "mood": "talk",
-          "durationMs": 9090,
+          "tier": "vip"
+        },
+        {
+          "text": "الحمد لله بكل لطف وهدوء، أتمنى لك يوماً جميلاً ومريحاً، وأنا جاهز أساعدك فوراً.",
+          "file": "sounds_gemini/princess_layla_chatGood_35.wav",
+          "mood": "talk",
+          "durationMs": 8730,
           "tier": "vip"
         }
       ],
@@ -7545,7 +7575,13 @@
           "text": "على الرحب والسعة دائماً، كلك ذوق ولطف، شو رأيك نبدأ هلق؟",
           "file": "sounds_gemini/princess_layla_thanks_21.wav",
           "mood": "talk",
-          "durationMs": 5850,
+          "tier": "vip"
+        },
+        {
+          "text": "تكرم عينك، على الرحب والسعة دائماً، كلك ذوق ولطف — أنثوي راقٍ وناعم وهادئ ومضياف.",
+          "file": "sounds_gemini/princess_layla_thanks_36.wav",
+          "mood": "talk",
+          "durationMs": 4970,
           "tier": "vip"
         }
       ],
@@ -7560,7 +7596,13 @@
           "text": "أبشر يا غالي، التفاصيل الصغيرة والترتيب الهادئ دايماً بيصنعوا فرق كبير — أنثوي راقٍ وناعم وهادئ ومضياف.",
           "file": "sounds_gemini/princess_layla_touchHead_22.wav",
           "mood": "talk",
-          "durationMs": 6610,
+          "tier": "vip"
+        },
+        {
+          "text": "التفاصيل الصغيرة والترتيب الهادئ دايماً بيصنعوا فرق كبير، وأنا جاهز أساعدك فوراً.",
+          "file": "sounds_gemini/princess_layla_touchHead_37.wav",
+          "mood": "talk",
+          "durationMs": 6650,
           "tier": "vip"
         }
       ],
@@ -7575,7 +7617,13 @@
           "text": "على مهلك تماماً، نختار يلي بيناسب ذوقك وراحتك بكل سرور، شو رأيك نبدأ هلق؟",
           "file": "sounds_gemini/princess_layla_touchBody_23.wav",
           "mood": "talk",
-          "durationMs": 7530,
+          "tier": "vip"
+        },
+        {
+          "text": "يا سلام عليك، على مهلك تماماً، نختار يلي بيناسب ذوقك وراحتك بكل سرور — أنثوي راقٍ وناعم وهادئ ومضياف.",
+          "file": "sounds_gemini/princess_layla_touchBody_38.wav",
+          "mood": "talk",
+          "durationMs": 7210,
           "tier": "vip"
         }
       ],
@@ -7590,7 +7638,13 @@
           "text": "نورتنا اليوم، تقديم الضيافة بترتيب وبساطة مع مشروب مناسب بيترك أجمل انطباع — أنثوي راقٍ وناعم وهادئ ومضياف.",
           "file": "sounds_gemini/princess_layla_tip_24.wav",
           "mood": "talk",
-          "durationMs": 7370,
+          "tier": "vip"
+        },
+        {
+          "text": "تقديم الضيافة بترتيب وبساطة مع مشروب مناسب بيترك أجمل انطباع، وأنا جاهز أساعدك فوراً.",
+          "file": "sounds_gemini/princess_layla_tip_39.wav",
+          "mood": "talk",
+          "durationMs": 8970,
           "tier": "vip"
         }
       ],
@@ -7605,7 +7659,13 @@
           "text": "سؤال ذوق لطيف: بتفضل الضيافة بالبسكوت والشوكولاتة ولا بالمشروبات الدافئة، خبرني شو ببالك؟",
           "file": "sounds_gemini/princess_layla_challenge_25.wav",
           "mood": "challenge",
-          "durationMs": 8610,
+          "tier": "vip"
+        },
+        {
+          "text": "أبشر يا غالي، سؤال ذوق لطيف: بتفضل الضيافة بالبسكوت والشوكولاتة ولا بالمشروبات الدافئة — أنثوي راقٍ وناعم وهادئ ومضياف.",
+          "file": "sounds_gemini/princess_layla_challenge_40.wav",
+          "mood": "challenge",
+          "durationMs": 7610,
           "tier": "vip"
         }
       ],
@@ -7620,7 +7680,13 @@
           "text": "يا هلا فيك، هي خيارات الضيافة والحلى المتوفرة حالياً في متجر معاذ لتنسيقها — أنثوي راقٍ وناعم وهادئ ومضياف.",
           "file": "sounds_gemini/princess_layla_shopBridge_26.wav",
           "mood": "talk",
-          "durationMs": 7370,
+          "tier": "vip"
+        },
+        {
+          "text": "هي خيارات الضيافة والحلى المتوفرة حالياً في متجر معاذ لتنسيقها، وأنا جاهز أساعدك فوراً.",
+          "file": "sounds_gemini/princess_layla_shopBridge_41.wav",
+          "mood": "talk",
+          "durationMs": 8490,
           "tier": "vip"
         }
       ],
@@ -7629,7 +7695,13 @@
           "text": "بكل لطف، أضفت الصنف إلى سلتك، نحب نضيف شي تاني؟",
           "file": "sounds_gemini/princess_layla_added_12.wav",
           "mood": "talk",
-          "durationMs": 5090,
+          "tier": "vip"
+        },
+        {
+          "text": "بكل لطف، أضفت الصنف إلى سلتك، نحب نضيف شي تاني، خبرني شو ببالك؟",
+          "file": "sounds_gemini/princess_layla_added_27.wav",
+          "mood": "talk",
+          "durationMs": 6770,
           "tier": "vip"
         }
       ],
@@ -7638,7 +7710,13 @@
           "text": "هاد الصنف غير متوفر هلق، شوف هالخيارات الأنيقة المتوفرة قدامك.",
           "file": "sounds_gemini/princess_layla_alternative_13.wav",
           "mood": "talk",
-          "durationMs": 6170,
+          "tier": "vip"
+        },
+        {
+          "text": "بكل سرور، هاد الصنف غير متوفر هلق، شوف هالخيارات الأنيقة المتوفرة قدامك — أنثوي راقٍ وناعم وهادئ ومضياف.",
+          "file": "sounds_gemini/princess_layla_alternative_28.wav",
+          "mood": "talk",
+          "durationMs": 6890,
           "tier": "vip"
         }
       ],
@@ -7647,7 +7725,13 @@
           "text": "خذ راحتك بالتصفح، وإذا حابب أساعدك بتنسيق ضيافة أو حلى أنا جاهزة.",
           "file": "sounds_gemini/princess_layla_idleNudge_14.wav",
           "mood": "talk",
-          "durationMs": 6290,
+          "tier": "vip"
+        },
+        {
+          "text": "خذ راحتك بالتصفح، وإذا حابب أساعدك بتنسيق ضيافة أو حلى أنا جاهزة، خبرني شو ببالك؟",
+          "file": "sounds_gemini/princess_layla_idleNudge_29.wav",
+          "mood": "talk",
+          "durationMs": 8610,
           "tier": "vip"
         }
       ],
@@ -7656,7 +7740,13 @@
           "text": "أوقات سعيدة ومليئة بالراحة والذوق، نراك قريباً إن شاء الله!",
           "file": "sounds_gemini/princess_layla_farewell_15.wav",
           "mood": "talk",
-          "durationMs": 5290,
+          "tier": "vip"
+        },
+        {
+          "text": "على عيني، أوقات سعيدة ومليئة بالراحة والذوق، نراك قريباً إن شاء الله — أنثوي راقٍ وناعم وهادئ ومضياف.",
+          "file": "sounds_gemini/princess_layla_farewell_30.wav",
+          "mood": "talk",
+          "durationMs": 6810,
           "tier": "vip"
         }
       ]
