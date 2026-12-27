@@ -1,6 +1,6 @@
 {
   "version": "5.0-vip10x-std5x",
-  "updatedAt": "2026-12-26T20:51:57Z",
+  "updatedAt": "2026-12-27T00:44:47Z",
   "personas": {
     "anime_ritaj": {
       "greet": [
@@ -7476,7 +7476,13 @@
           "text": "أهلاً بك في جناح الضيافة الراقية! يسعدني وجودك، شو حابب نرتب، خبرني شو ببالك؟",
           "file": "sounds_gemini/princess_layla_greet_31.wav",
           "mood": "talk",
-          "durationMs": 8410,
+          "tier": "vip"
+        },
+        {
+          "text": "بكل سرور، أهلاً بك في جناح الضيافة الراقية! يسعدني وجودك، شو حابب نرتب — أنثوي راقٍ وناعم وهادئ ومضياف.",
+          "file": "sounds_gemini/princess_layla_greet_46.wav",
+          "mood": "talk",
+          "durationMs": 7010,
           "tier": "vip"
         }
       ],
@@ -7497,7 +7503,6 @@
           "text": "حياك الله، صباح الإشراق والهدوء، يوم جميل يبدأ بقهوة رايقة ولمسة لطيفة — أنثوي راقٍ وناعم وهادئ ومضياف.",
           "file": "sounds_gemini/princess_layla_greetMorning_32.wav",
           "mood": "talk",
-          "durationMs": 7090,
           "tier": "vip"
         }
       ],
@@ -7518,7 +7523,6 @@
           "text": "مساء السكينة والذوق، وقت مثالي لجلسة هادئة وضيافة مرتبة، خبرني شو ببالك؟",
           "file": "sounds_gemini/princess_layla_greetEvening_33.wav",
           "mood": "talk",
-          "durationMs": 8610,
           "tier": "vip"
         }
       ],
@@ -7539,7 +7543,6 @@
           "text": "أهلاً بك يا غالي، يا أهلاً بعودتك اللطيفة، نورتنا من جديد، شو بنختار اليوم — أنثوي راقٍ وناعم وهادئ ومضياف.",
           "file": "sounds_gemini/princess_layla_welcomeBack_34.wav",
           "mood": "talk",
-          "durationMs": 7810,
           "tier": "vip"
         }
       ],
@@ -7560,7 +7563,6 @@
           "text": "الحمد لله بكل لطف وهدوء، أتمنى لك يوماً جميلاً ومريحاً، وأنا جاهز أساعدك فوراً.",
           "file": "sounds_gemini/princess_layla_chatGood_35.wav",
           "mood": "talk",
-          "durationMs": 8730,
           "tier": "vip"
         }
       ],
@@ -7581,7 +7583,6 @@
           "text": "تكرم عينك، على الرحب والسعة دائماً، كلك ذوق ولطف — أنثوي راقٍ وناعم وهادئ ومضياف.",
           "file": "sounds_gemini/princess_layla_thanks_36.wav",
           "mood": "talk",
-          "durationMs": 4970,
           "tier": "vip"
         }
       ],
@@ -7602,7 +7603,6 @@
           "text": "التفاصيل الصغيرة والترتيب الهادئ دايماً بيصنعوا فرق كبير، وأنا جاهز أساعدك فوراً.",
           "file": "sounds_gemini/princess_layla_touchHead_37.wav",
           "mood": "talk",
-          "durationMs": 6650,
           "tier": "vip"
         }
       ],
@@ -7623,7 +7623,6 @@
           "text": "يا سلام عليك، على مهلك تماماً، نختار يلي بيناسب ذوقك وراحتك بكل سرور — أنثوي راقٍ وناعم وهادئ ومضياف.",
           "file": "sounds_gemini/princess_layla_touchBody_38.wav",
           "mood": "talk",
-          "durationMs": 7210,
           "tier": "vip"
         }
       ],
@@ -7644,7 +7643,6 @@
           "text": "تقديم الضيافة بترتيب وبساطة مع مشروب مناسب بيترك أجمل انطباع، وأنا جاهز أساعدك فوراً.",
           "file": "sounds_gemini/princess_layla_tip_39.wav",
           "mood": "talk",
-          "durationMs": 8970,
           "tier": "vip"
         }
       ],
@@ -7665,7 +7663,6 @@
           "text": "أبشر يا غالي، سؤال ذوق لطيف: بتفضل الضيافة بالبسكوت والشوكولاتة ولا بالمشروبات الدافئة — أنثوي راقٍ وناعم وهادئ ومضياف.",
           "file": "sounds_gemini/princess_layla_challenge_40.wav",
           "mood": "challenge",
-          "durationMs": 7610,
           "tier": "vip"
         }
       ],
@@ -7686,7 +7683,6 @@
           "text": "هي خيارات الضيافة والحلى المتوفرة حالياً في متجر معاذ لتنسيقها، وأنا جاهز أساعدك فوراً.",
           "file": "sounds_gemini/princess_layla_shopBridge_41.wav",
           "mood": "talk",
-          "durationMs": 8490,
           "tier": "vip"
         }
       ],
@@ -7701,7 +7697,13 @@
           "text": "بكل لطف، أضفت الصنف إلى سلتك، نحب نضيف شي تاني، خبرني شو ببالك؟",
           "file": "sounds_gemini/princess_layla_added_27.wav",
           "mood": "talk",
-          "durationMs": 6770,
+          "tier": "vip"
+        },
+        {
+          "text": "نورتنا اليوم، بكل لطف، أضفت الصنف إلى سلتك، نحب نضيف شي تاني — أنثوي راقٍ وناعم وهادئ ومضياف.",
+          "file": "sounds_gemini/princess_layla_added_42.wav",
+          "mood": "talk",
+          "durationMs": 6690,
           "tier": "vip"
         }
       ],
@@ -7716,7 +7718,13 @@
           "text": "بكل سرور، هاد الصنف غير متوفر هلق، شوف هالخيارات الأنيقة المتوفرة قدامك — أنثوي راقٍ وناعم وهادئ ومضياف.",
           "file": "sounds_gemini/princess_layla_alternative_28.wav",
           "mood": "talk",
-          "durationMs": 6890,
+          "tier": "vip"
+        },
+        {
+          "text": "هاد الصنف غير متوفر هلق، شوف هالخيارات الأنيقة المتوفرة قدامك، خلينا نرتبها على رواق.",
+          "file": "sounds_gemini/princess_layla_alternative_43.wav",
+          "mood": "talk",
+          "durationMs": 6930,
           "tier": "vip"
         }
       ],
@@ -7731,7 +7739,13 @@
           "text": "خذ راحتك بالتصفح، وإذا حابب أساعدك بتنسيق ضيافة أو حلى أنا جاهزة، خبرني شو ببالك؟",
           "file": "sounds_gemini/princess_layla_idleNudge_29.wav",
           "mood": "talk",
-          "durationMs": 8610,
+          "tier": "vip"
+        },
+        {
+          "text": "يا هلا فيك، خذ راحتك بالتصفح، وإذا حابب أساعدك بتنسيق ضيافة أو حلى أنا جاهزة — أنثوي راقٍ وناعم وهادئ ومضياف.",
+          "file": "sounds_gemini/princess_layla_idleNudge_44.wav",
+          "mood": "talk",
+          "durationMs": 7490,
           "tier": "vip"
         }
       ],
@@ -7746,7 +7760,13 @@
           "text": "على عيني، أوقات سعيدة ومليئة بالراحة والذوق، نراك قريباً إن شاء الله — أنثوي راقٍ وناعم وهادئ ومضياف.",
           "file": "sounds_gemini/princess_layla_farewell_30.wav",
           "mood": "talk",
-          "durationMs": 6810,
+          "tier": "vip"
+        },
+        {
+          "text": "أوقات سعيدة ومليئة بالراحة والذوق، نراك قريباً إن شاء الله، خلينا نرتبها على رواق.",
+          "file": "sounds_gemini/princess_layla_farewell_45.wav",
+          "mood": "talk",
+          "durationMs": 7490,
           "tier": "vip"
         }
       ]
