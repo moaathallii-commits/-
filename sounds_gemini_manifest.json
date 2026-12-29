@@ -1,6 +1,6 @@
 {
   "version": "5.0-vip10x-std5x",
-  "updatedAt": "2026-12-29T09:31:28Z",
+  "updatedAt": "2026-12-29T17:58:30Z",
   "personas": {
     "anime_ritaj": {
       "greet": [
@@ -7637,6 +7637,13 @@
           "file": "sounds_gemini/princess_layla_greetEvening_123.wav",
           "mood": "talk",
           "tier": "vip"
+        },
+        {
+          "text": "على عيني، مساء السكينة والذوق، وقت مثالي لجلسة هادئة وضيافة مرتبة — أنثوي راقٍ وناعم وهادئ ومضياف.",
+          "file": "sounds_gemini/princess_layla_greetEvening_138.wav",
+          "mood": "talk",
+          "durationMs": 6530,
+          "tier": "vip"
         }
       ],
       "welcomeBack": [
@@ -7692,6 +7699,13 @@
           "text": "أهلاً بك يا غالي، يا أهلاً بعودتك اللطيفة، نورتنا من جديد، شو بنختار اليوم — أنثوي راقٍ وناعم وهادئ ومضياف.",
           "file": "sounds_gemini/princess_layla_welcomeBack_124.wav",
           "mood": "talk",
+          "tier": "vip"
+        },
+        {
+          "text": "يا أهلاً بعودتك اللطيفة، نورتنا من جديد، شو بنختار اليوم، نكمل سوا بكل نشاط.",
+          "file": "sounds_gemini/princess_layla_welcomeBack_139.wav",
+          "mood": "talk",
+          "durationMs": 8170,
           "tier": "vip"
         }
       ],
@@ -7754,7 +7768,6 @@
           "text": "حياك الله، الحمد لله بكل لطف وهدوء، أتمنى لك يوماً جميلاً ومريحاً — أنثوي راقٍ وناعم وهادئ ومضياف.",
           "file": "sounds_gemini/princess_layla_chatGood_140.wav",
           "mood": "talk",
-          "durationMs": 7290,
           "tier": "vip"
         }
       ],
@@ -7817,7 +7830,6 @@
           "text": "على الرحب والسعة دائماً، كلك ذوق ولطف، نكمل سوا بكل نشاط.",
           "file": "sounds_gemini/princess_layla_thanks_141.wav",
           "mood": "talk",
-          "durationMs": 6610,
           "tier": "vip"
         }
       ],
@@ -7874,6 +7886,13 @@
           "text": "التفاصيل الصغيرة والترتيب الهادئ دايماً بيصنعوا فرق كبير، شو حابب نعمل الآن؟",
           "file": "sounds_gemini/princess_layla_touchHead_127.wav",
           "mood": "talk",
+          "tier": "vip"
+        },
+        {
+          "text": "أهلاً بك يا غالي، التفاصيل الصغيرة والترتيب الهادئ دايماً بيصنعوا فرق كبير — أنثوي راقٍ وناعم وهادئ ومضياف.",
+          "file": "sounds_gemini/princess_layla_touchHead_142.wav",
+          "mood": "talk",
+          "durationMs": 6850,
           "tier": "vip"
         }
       ],
@@ -7936,7 +7955,6 @@
           "text": "على مهلك تماماً، نختار يلي بيناسب ذوقك وراحتك بكل سرور، قول يلي بناسبك.",
           "file": "sounds_gemini/princess_layla_touchBody_143.wav",
           "mood": "talk",
-          "durationMs": 7050,
           "tier": "vip"
         }
       ],
@@ -7999,7 +8017,6 @@
           "text": "تكرم عينك، تقديم الضيافة بترتيب وبساطة مع مشروب مناسب بيترك أجمل انطباع — أنثوي راقٍ وناعم وهادئ ومضياف.",
           "file": "sounds_gemini/princess_layla_tip_144.wav",
           "mood": "talk",
-          "durationMs": 8010,
           "tier": "vip"
         }
       ],
@@ -8062,7 +8079,6 @@
           "text": "سؤال ذوق لطيف: بتفضل الضيافة بالبسكوت والشوكولاتة ولا بالمشروبات الدافئة، قول يلي بناسبك.",
           "file": "sounds_gemini/princess_layla_challenge_145.wav",
           "mood": "challenge",
-          "durationMs": 8450,
           "tier": "vip"
         }
       ],
@@ -8120,6 +8136,13 @@
           "file": "sounds_gemini/princess_layla_shopBridge_131.wav",
           "mood": "talk",
           "tier": "vip"
+        },
+        {
+          "text": "يا سلام عليك، هي خيارات الضيافة والحلى المتوفرة حالياً في متجر معاذ لتنسيقها — أنثوي راقٍ وناعم وهادئ ومضياف.",
+          "file": "sounds_gemini/princess_layla_shopBridge_146.wav",
+          "mood": "talk",
+          "durationMs": 7690,
+          "tier": "vip"
         }
       ],
       "added": [
@@ -8176,6 +8199,13 @@
           "file": "sounds_gemini/princess_layla_added_132.wav",
           "mood": "talk",
           "tier": "vip"
+        },
+        {
+          "text": "بكل لطف، أضفت الصنف إلى سلتك، نحب نضيف شي تاني، قول يلي بناسبك.",
+          "file": "sounds_gemini/princess_layla_added_147.wav",
+          "mood": "talk",
+          "durationMs": 6530,
+          "tier": "vip"
         }
       ],
       "alternative": [
@@ -8231,6 +8261,13 @@
           "text": "هاد الصنف غير متوفر هلق، شوف هالخيارات الأنيقة المتوفرة قدامك، نكمل سوا بكل نشاط.",
           "file": "sounds_gemini/princess_layla_alternative_133.wav",
           "mood": "talk",
+          "tier": "vip"
+        },
+        {
+          "text": "أبشر يا غالي، هاد الصنف غير متوفر هلق، شوف هالخيارات الأنيقة المتوفرة قدامك — أنثوي راقٍ وناعم وهادئ ومضياف.",
+          "file": "sounds_gemini/princess_layla_alternative_148.wav",
+          "mood": "talk",
+          "durationMs": 7170,
           "tier": "vip"
         }
       ],
@@ -8293,7 +8330,6 @@
           "text": "خذ راحتك بالتصفح، وإذا حابب أساعدك بتنسيق ضيافة أو حلى أنا جاهزة، قول يلي بناسبك.",
           "file": "sounds_gemini/princess_layla_idleNudge_149.wav",
           "mood": "talk",
-          "durationMs": 7810,
           "tier": "vip"
         }
       ],
@@ -8356,7 +8392,6 @@
           "text": "نورتنا اليوم، أوقات سعيدة ومليئة بالراحة والذوق، نراك قريباً إن شاء الله — أنثوي راقٍ وناعم وهادئ ومضياف.",
           "file": "sounds_gemini/princess_layla_farewell_150.wav",
           "mood": "talk",
-          "durationMs": 7010,
           "tier": "vip"
         }
       ]
@@ -8368,6 +8403,13 @@
           "file": "sounds_gemini/athlete_greet_1.wav",
           "mood": "talk",
           "tier": "standard"
+        },
+        {
+          "text": "أهلاً بك يا غالي، يا أهلاً وسهلاً! نورت متجر معاذ، شو بتحب نجهزلك اليوم — athlete.",
+          "file": "sounds_gemini/athlete_greet_16.wav",
+          "mood": "talk",
+          "durationMs": 5850,
+          "tier": "standard"
         }
       ],
       "greetMorning": [
@@ -8376,6 +8418,13 @@
           "file": "sounds_gemini/athlete_greetMorning_2.wav",
           "mood": "talk",
           "tier": "standard"
+        },
+        {
+          "text": "صباح الخير والنشاط! نورت متجر معاذ، بشو نبدأ سلتك الصباحية، شو رأيك نبدأ هلق؟",
+          "file": "sounds_gemini/athlete_greetMorning_17.wav",
+          "mood": "talk",
+          "durationMs": 6290,
+          "tier": "standard"
         }
       ],
       "greetEvening": [
@@ -8383,7 +8432,13 @@
           "text": "مساء الخير والروقان! نورت متجر معاذ، شو نجهزلك الليلة؟",
           "file": "sounds_gemini/athlete_greetEvening_3.wav",
           "mood": "talk",
-          "durationMs": 5250,
+          "tier": "standard"
+        },
+        {
+          "text": "تكرم عينك، مساء الخير والروقان! نورت متجر معاذ، شو نجهزلك الليلة — athlete.",
+          "file": "sounds_gemini/athlete_greetEvening_18.wav",
+          "mood": "talk",
+          "durationMs": 5490,
           "tier": "standard"
         }
       ],
@@ -8392,7 +8447,13 @@
           "text": "يا مية هلا بعودتك يا غالي! نعيد نفس أغراضك ولا نختار شي جديد؟",
           "file": "sounds_gemini/athlete_welcomeBack_4.wav",
           "mood": "talk",
-          "durationMs": 4930,
+          "tier": "standard"
+        },
+        {
+          "text": "يا مية هلا بعودتك يا غالي! نعيد نفس أغراضك ولا نختار شي جديد، شو رأيك نبدأ هلق؟",
+          "file": "sounds_gemini/athlete_welcomeBack_19.wav",
+          "mood": "talk",
+          "durationMs": 6050,
           "tier": "standard"
         }
       ],
@@ -8401,7 +8462,15 @@
           "text": "أنا بخير والحمد لله، كيف بقدر أساعدك اليوم؟",
           "file": "sounds_gemini/athlete_chatGood_5.wav",
           "mood": "talk",
-          "durationMs": 3730,
+          "tier": "standard"
+        }
+      ],
+      "thanks": [
+        {
+          "text": "العفو يا غالي، تكرم عينك ويسعدني دائماً أكون بخدمتك.",
+          "file": "sounds_gemini/athlete_thanks_6.wav",
+          "mood": "talk",
+          "durationMs": 4370,
           "tier": "standard"
         }
       ],
@@ -8410,7 +8479,6 @@
           "text": "أهلاً بك يا غالي، أنا جاهز أساعدك بأي طلب أو وصفة.",
           "file": "sounds_gemini/athlete_touchHead_7.wav",
           "mood": "talk",
-          "durationMs": 4050,
           "tier": "standard"
         }
       ],
@@ -8419,7 +8487,6 @@
           "text": "تكرم عينك، قولي شو ناقصك من المتجر لنرتبه سوا.",
           "file": "sounds_gemini/athlete_touchBody_8.wav",
           "mood": "talk",
-          "durationMs": 3970,
           "tier": "standard"
         }
       ],
@@ -8428,7 +8495,6 @@
           "text": "تحديد الكمية المناسبة قبل إضافة الصنف للسلة بيخلي طلبك أرتب وأدق.",
           "file": "sounds_gemini/athlete_tip_9.wav",
           "mood": "talk",
-          "durationMs": 4850,
           "tier": "standard"
         }
       ],
@@ -8437,7 +8503,6 @@
           "text": "سؤال سريع: بتحب نبدأ بطبخة اليوم ولا بتشكيلة تسالي ومشروبات؟",
           "file": "sounds_gemini/athlete_challenge_10.wav",
           "mood": "challenge",
-          "durationMs": 4770,
           "tier": "standard"
         }
       ],
@@ -8446,7 +8511,42 @@
           "text": "هي الأصناف المتوفرة حالياً في الفرع، حدد الكمية يلي بتناسبك.",
           "file": "sounds_gemini/athlete_shopBridge_11.wav",
           "mood": "talk",
-          "durationMs": 4170,
+          "tier": "standard"
+        }
+      ],
+      "added": [
+        {
+          "text": "ممتاز، تمت إضافة الصنف إلى السلة بنجاح، نكمل؟",
+          "file": "sounds_gemini/athlete_added_12.wav",
+          "mood": "talk",
+          "durationMs": 3970,
+          "tier": "standard"
+        }
+      ],
+      "alternative": [
+        {
+          "text": "هاد الصنف خالص هلق، بس عرضتلك أقرب البدائل المتوفرة.",
+          "file": "sounds_gemini/athlete_alternative_13.wav",
+          "mood": "talk",
+          "durationMs": 4330,
+          "tier": "standard"
+        }
+      ],
+      "idleNudge": [
+        {
+          "text": "محتار شو تاخد يا غالي؟ خبرني شو عبالك وأنا برتبلك السلة.",
+          "file": "sounds_gemini/athlete_idleNudge_14.wav",
+          "mood": "talk",
+          "durationMs": 4570,
+          "tier": "standard"
+        }
+      ],
+      "farewell": [
+        {
+          "text": "الله يعطيك العافية، نورت متجر معاذ ودائماً بخدمتك.",
+          "file": "sounds_gemini/athlete_farewell_15.wav",
+          "mood": "talk",
+          "durationMs": 4370,
           "tier": "standard"
         }
       ]
