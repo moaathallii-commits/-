@@ -1,6 +1,6 @@
 {
   "version": "5.0-vip10x-std5x",
-  "updatedAt": "2026-12-30T06:19:49Z",
+  "updatedAt": "2026-12-30T15:06:03Z",
   "personas": {
     "anime_ritaj": {
       "greet": [
@@ -8409,6 +8409,13 @@
           "file": "sounds_gemini/athlete_greet_31.wav",
           "mood": "talk",
           "tier": "standard"
+        },
+        {
+          "text": "بكل سرور، يا أهلاً وسهلاً! نورت متجر معاذ، شو بتحب نجهزلك اليوم — athlete.",
+          "file": "sounds_gemini/athlete_greet_46.wav",
+          "mood": "talk",
+          "durationMs": 5170,
+          "tier": "standard"
         }
       ],
       "greetMorning": [
@@ -8469,6 +8476,13 @@
           "file": "sounds_gemini/athlete_welcomeBack_34.wav",
           "mood": "talk",
           "tier": "standard"
+        },
+        {
+          "text": "يا مية هلا بعودتك يا غالي! نعيد نفس أغراضك ولا نختار شي جديد، خلينا نرتبها على رواق.",
+          "file": "sounds_gemini/athlete_welcomeBack_49.wav",
+          "mood": "talk",
+          "durationMs": 6690,
+          "tier": "standard"
         }
       ],
       "chatGood": [
@@ -8488,7 +8502,13 @@
           "text": "أنا بخير والحمد لله، كيف بقدر أساعدك اليوم، وأنا جاهز أساعدك فوراً.",
           "file": "sounds_gemini/athlete_chatGood_35.wav",
           "mood": "talk",
-          "durationMs": 4650,
+          "tier": "standard"
+        },
+        {
+          "text": "حياك الله، أنا بخير والحمد لله، كيف بقدر أساعدك اليوم — athlete.",
+          "file": "sounds_gemini/athlete_chatGood_50.wav",
+          "mood": "talk",
+          "durationMs": 4250,
           "tier": "standard"
         }
       ],
@@ -8509,7 +8529,13 @@
           "text": "تكرم عينك، العفو يا غالي، تكرم عينك ويسعدني دائماً أكون بخدمتك — athlete.",
           "file": "sounds_gemini/athlete_thanks_36.wav",
           "mood": "talk",
-          "durationMs": 5330,
+          "tier": "standard"
+        },
+        {
+          "text": "العفو يا غالي، تكرم عينك ويسعدني دائماً أكون بخدمتك، خلينا نرتبها على رواق.",
+          "file": "sounds_gemini/athlete_thanks_51.wav",
+          "mood": "talk",
+          "durationMs": 6290,
           "tier": "standard"
         }
       ],
@@ -8530,7 +8556,13 @@
           "text": "أهلاً بك يا غالي، أنا جاهز أساعدك بأي طلب أو وصفة، وأنا جاهز أساعدك فوراً.",
           "file": "sounds_gemini/athlete_touchHead_37.wav",
           "mood": "talk",
-          "durationMs": 5490,
+          "tier": "standard"
+        },
+        {
+          "text": "أهلاً بك يا غالي، أهلاً بك يا غالي، أنا جاهز أساعدك بأي طلب أو وصفة — athlete.",
+          "file": "sounds_gemini/athlete_touchHead_52.wav",
+          "mood": "talk",
+          "durationMs": 5570,
           "tier": "standard"
         }
       ],
@@ -8551,7 +8583,13 @@
           "text": "يا سلام عليك، تكرم عينك، قولي شو ناقصك من المتجر لنرتبه سوا — athlete.",
           "file": "sounds_gemini/athlete_touchBody_38.wav",
           "mood": "talk",
-          "durationMs": 5090,
+          "tier": "standard"
+        },
+        {
+          "text": "تكرم عينك، قولي شو ناقصك من المتجر لنرتبه سوا، شو حابب نعمل الآن؟",
+          "file": "sounds_gemini/athlete_touchBody_53.wav",
+          "mood": "talk",
+          "durationMs": 5410,
           "tier": "standard"
         }
       ],
@@ -8571,6 +8609,12 @@
         {
           "text": "تحديد الكمية المناسبة قبل إضافة الصنف للسلة بيخلي طلبك أرتب وأدق، وأنا جاهز أساعدك فوراً.",
           "file": "sounds_gemini/athlete_tip_39.wav",
+          "mood": "talk",
+          "tier": "standard"
+        },
+        {
+          "text": "تكرم عينك، تحديد الكمية المناسبة قبل إضافة الصنف للسلة بيخلي طلبك أرتب وأدق — athlete.",
+          "file": "sounds_gemini/athlete_tip_54.wav",
           "mood": "talk",
           "durationMs": 6530,
           "tier": "standard"
@@ -8593,7 +8637,13 @@
           "text": "أبشر يا غالي، سؤال سريع: بتحب نبدأ بطبخة اليوم ولا بتشكيلة تسالي ومشروبات — athlete.",
           "file": "sounds_gemini/athlete_challenge_40.wav",
           "mood": "challenge",
-          "durationMs": 5890,
+          "tier": "standard"
+        },
+        {
+          "text": "سؤال سريع: بتحب نبدأ بطبخة اليوم ولا بتشكيلة تسالي ومشروبات، شو حابب نعمل الآن؟",
+          "file": "sounds_gemini/athlete_challenge_55.wav",
+          "mood": "challenge",
+          "durationMs": 6130,
           "tier": "standard"
         }
       ],
@@ -8609,6 +8659,20 @@
           "file": "sounds_gemini/athlete_shopBridge_26.wav",
           "mood": "talk",
           "tier": "standard"
+        },
+        {
+          "text": "هي الأصناف المتوفرة حالياً في الفرع، حدد الكمية يلي بتناسبك، وأنا جاهز أساعدك فوراً.",
+          "file": "sounds_gemini/athlete_shopBridge_41.wav",
+          "mood": "talk",
+          "durationMs": 6050,
+          "tier": "standard"
+        },
+        {
+          "text": "يا سلام عليك، هي الأصناف المتوفرة حالياً في الفرع، حدد الكمية يلي بتناسبك — athlete.",
+          "file": "sounds_gemini/athlete_shopBridge_56.wav",
+          "mood": "talk",
+          "durationMs": 5530,
+          "tier": "standard"
         }
       ],
       "added": [
@@ -8622,6 +8686,20 @@
           "text": "ممتاز، تمت إضافة الصنف إلى السلة بنجاح، نكمل، خبرني شو ببالك؟",
           "file": "sounds_gemini/athlete_added_27.wav",
           "mood": "talk",
+          "tier": "standard"
+        },
+        {
+          "text": "نورتنا اليوم، ممتاز، تمت إضافة الصنف إلى السلة بنجاح، نكمل — athlete.",
+          "file": "sounds_gemini/athlete_added_42.wav",
+          "mood": "talk",
+          "durationMs": 5610,
+          "tier": "standard"
+        },
+        {
+          "text": "ممتاز، تمت إضافة الصنف إلى السلة بنجاح، نكمل، شو حابب نعمل الآن؟",
+          "file": "sounds_gemini/athlete_added_57.wav",
+          "mood": "talk",
+          "durationMs": 4730,
           "tier": "standard"
         }
       ],
@@ -8637,6 +8715,13 @@
           "file": "sounds_gemini/athlete_alternative_28.wav",
           "mood": "talk",
           "tier": "standard"
+        },
+        {
+          "text": "هاد الصنف خالص هلق، بس عرضتلك أقرب البدائل المتوفرة، خلينا نرتبها على رواق.",
+          "file": "sounds_gemini/athlete_alternative_43.wav",
+          "mood": "talk",
+          "durationMs": 5650,
+          "tier": "standard"
         }
       ],
       "idleNudge": [
@@ -8651,6 +8736,13 @@
           "file": "sounds_gemini/athlete_idleNudge_29.wav",
           "mood": "talk",
           "tier": "standard"
+        },
+        {
+          "text": "يا هلا فيك، محتار شو تاخد يا غالي؟ خبرني شو عبالك وأنا برتبلك السلة — athlete.",
+          "file": "sounds_gemini/athlete_idleNudge_44.wav",
+          "mood": "talk",
+          "durationMs": 5090,
+          "tier": "standard"
         }
       ],
       "farewell": [
@@ -8664,6 +8756,13 @@
           "text": "على عيني، الله يعطيك العافية، نورت متجر معاذ ودائماً بخدمتك — athlete.",
           "file": "sounds_gemini/athlete_farewell_30.wav",
           "mood": "talk",
+          "tier": "standard"
+        },
+        {
+          "text": "الله يعطيك العافية، نورت متجر معاذ ودائماً بخدمتك، خلينا نرتبها على رواق.",
+          "file": "sounds_gemini/athlete_farewell_45.wav",
+          "mood": "talk",
+          "durationMs": 5650,
           "tier": "standard"
         }
       ]
