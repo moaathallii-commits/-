@@ -1,6 +1,6 @@
 {
   "version": "5.0-vip10x-std5x",
-  "updatedAt": "2026-12-29T23:35:02Z",
+  "updatedAt": "2026-12-30T06:19:49Z",
   "personas": {
     "anime_ritaj": {
       "greet": [
@@ -8408,7 +8408,6 @@
           "text": "يا أهلاً وسهلاً! نورت متجر معاذ، شو بتحب نجهزلك اليوم، خبرني شو ببالك؟",
           "file": "sounds_gemini/athlete_greet_31.wav",
           "mood": "talk",
-          "durationMs": 5970,
           "tier": "standard"
         }
       ],
@@ -8429,7 +8428,6 @@
           "text": "حياك الله، صباح الخير والنشاط! نورت متجر معاذ، بشو نبدأ سلتك الصباحية — athlete.",
           "file": "sounds_gemini/athlete_greetMorning_32.wav",
           "mood": "talk",
-          "durationMs": 5810,
           "tier": "standard"
         }
       ],
@@ -8450,7 +8448,6 @@
           "text": "مساء الخير والروقان! نورت متجر معاذ، شو نجهزلك الليلة، خبرني شو ببالك؟",
           "file": "sounds_gemini/athlete_greetEvening_33.wav",
           "mood": "talk",
-          "durationMs": 6490,
           "tier": "standard"
         }
       ],
@@ -8471,7 +8468,6 @@
           "text": "أهلاً بك يا غالي، يا مية هلا بعودتك يا غالي! نعيد نفس أغراضك ولا نختار شي جديد — athlete.",
           "file": "sounds_gemini/athlete_welcomeBack_34.wav",
           "mood": "talk",
-          "durationMs": 6570,
           "tier": "standard"
         }
       ],
@@ -8486,7 +8482,13 @@
           "text": "يا سلام عليك، أنا بخير والحمد لله، كيف بقدر أساعدك اليوم — athlete.",
           "file": "sounds_gemini/athlete_chatGood_20.wav",
           "mood": "talk",
-          "durationMs": 4250,
+          "tier": "standard"
+        },
+        {
+          "text": "أنا بخير والحمد لله، كيف بقدر أساعدك اليوم، وأنا جاهز أساعدك فوراً.",
+          "file": "sounds_gemini/athlete_chatGood_35.wav",
+          "mood": "talk",
+          "durationMs": 4650,
           "tier": "standard"
         }
       ],
@@ -8501,7 +8503,13 @@
           "text": "العفو يا غالي، تكرم عينك ويسعدني دائماً أكون بخدمتك، شو رأيك نبدأ هلق؟",
           "file": "sounds_gemini/athlete_thanks_21.wav",
           "mood": "talk",
-          "durationMs": 5450,
+          "tier": "standard"
+        },
+        {
+          "text": "تكرم عينك، العفو يا غالي، تكرم عينك ويسعدني دائماً أكون بخدمتك — athlete.",
+          "file": "sounds_gemini/athlete_thanks_36.wav",
+          "mood": "talk",
+          "durationMs": 5330,
           "tier": "standard"
         }
       ],
@@ -8516,7 +8524,13 @@
           "text": "أبشر يا غالي، أهلاً بك يا غالي، أنا جاهز أساعدك بأي طلب أو وصفة — athlete.",
           "file": "sounds_gemini/athlete_touchHead_22.wav",
           "mood": "talk",
-          "durationMs": 5530,
+          "tier": "standard"
+        },
+        {
+          "text": "أهلاً بك يا غالي، أنا جاهز أساعدك بأي طلب أو وصفة، وأنا جاهز أساعدك فوراً.",
+          "file": "sounds_gemini/athlete_touchHead_37.wav",
+          "mood": "talk",
+          "durationMs": 5490,
           "tier": "standard"
         }
       ],
@@ -8531,7 +8545,13 @@
           "text": "تكرم عينك، قولي شو ناقصك من المتجر لنرتبه سوا، شو رأيك نبدأ هلق؟",
           "file": "sounds_gemini/athlete_touchBody_23.wav",
           "mood": "talk",
-          "durationMs": 5530,
+          "tier": "standard"
+        },
+        {
+          "text": "يا سلام عليك، تكرم عينك، قولي شو ناقصك من المتجر لنرتبه سوا — athlete.",
+          "file": "sounds_gemini/athlete_touchBody_38.wav",
+          "mood": "talk",
+          "durationMs": 5090,
           "tier": "standard"
         }
       ],
@@ -8546,7 +8566,13 @@
           "text": "نورتنا اليوم، تحديد الكمية المناسبة قبل إضافة الصنف للسلة بيخلي طلبك أرتب وأدق — athlete.",
           "file": "sounds_gemini/athlete_tip_24.wav",
           "mood": "talk",
-          "durationMs": 6490,
+          "tier": "standard"
+        },
+        {
+          "text": "تحديد الكمية المناسبة قبل إضافة الصنف للسلة بيخلي طلبك أرتب وأدق، وأنا جاهز أساعدك فوراً.",
+          "file": "sounds_gemini/athlete_tip_39.wav",
+          "mood": "talk",
+          "durationMs": 6530,
           "tier": "standard"
         }
       ],
@@ -8561,7 +8587,13 @@
           "text": "سؤال سريع: بتحب نبدأ بطبخة اليوم ولا بتشكيلة تسالي ومشروبات، خبرني شو ببالك؟",
           "file": "sounds_gemini/athlete_challenge_25.wav",
           "mood": "challenge",
-          "durationMs": 5930,
+          "tier": "standard"
+        },
+        {
+          "text": "أبشر يا غالي، سؤال سريع: بتحب نبدأ بطبخة اليوم ولا بتشكيلة تسالي ومشروبات — athlete.",
+          "file": "sounds_gemini/athlete_challenge_40.wav",
+          "mood": "challenge",
+          "durationMs": 5890,
           "tier": "standard"
         }
       ],
@@ -8576,7 +8608,6 @@
           "text": "يا هلا فيك، هي الأصناف المتوفرة حالياً في الفرع، حدد الكمية يلي بتناسبك — athlete.",
           "file": "sounds_gemini/athlete_shopBridge_26.wav",
           "mood": "talk",
-          "durationMs": 5890,
           "tier": "standard"
         }
       ],
@@ -8591,7 +8622,6 @@
           "text": "ممتاز، تمت إضافة الصنف إلى السلة بنجاح، نكمل، خبرني شو ببالك؟",
           "file": "sounds_gemini/athlete_added_27.wav",
           "mood": "talk",
-          "durationMs": 5570,
           "tier": "standard"
         }
       ],
@@ -8606,7 +8636,6 @@
           "text": "بكل سرور، هاد الصنف خالص هلق، بس عرضتلك أقرب البدائل المتوفرة — athlete.",
           "file": "sounds_gemini/athlete_alternative_28.wav",
           "mood": "talk",
-          "durationMs": 5210,
           "tier": "standard"
         }
       ],
@@ -8621,7 +8650,6 @@
           "text": "محتار شو تاخد يا غالي؟ خبرني شو عبالك وأنا برتبلك السلة، خبرني شو ببالك؟",
           "file": "sounds_gemini/athlete_idleNudge_29.wav",
           "mood": "talk",
-          "durationMs": 6210,
           "tier": "standard"
         }
       ],
@@ -8636,7 +8664,6 @@
           "text": "على عيني، الله يعطيك العافية، نورت متجر معاذ ودائماً بخدمتك — athlete.",
           "file": "sounds_gemini/athlete_farewell_30.wav",
           "mood": "talk",
-          "durationMs": 4850,
           "tier": "standard"
         }
       ]
