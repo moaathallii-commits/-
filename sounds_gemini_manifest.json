@@ -1,6 +1,6 @@
 {
   "version": "5.0-vip10x-std5x",
-  "updatedAt": "2027-01-02T03:28:08Z",
+  "updatedAt": "2027-01-02T11:27:35Z",
   "personas": {
     "anime_ritaj": {
       "greet": [
@@ -9372,7 +9372,13 @@
           "text": "يا أهلاً وسهلاً! نورت متجر معاذ، شو بتحب نجهزلك اليوم، خبرني شو ببالك؟",
           "file": "sounds_gemini/chef_greet_31.wav",
           "mood": "talk",
-          "durationMs": 6090,
+          "tier": "standard"
+        },
+        {
+          "text": "بكل سرور، يا أهلاً وسهلاً! نورت متجر معاذ، شو بتحب نجهزلك اليوم — chef.",
+          "file": "sounds_gemini/chef_greet_46.wav",
+          "mood": "talk",
+          "durationMs": 6010,
           "tier": "standard"
         }
       ],
@@ -9393,7 +9399,13 @@
           "text": "حياك الله، صباح الخير والنشاط! نورت متجر معاذ، بشو نبدأ سلتك الصباحية — chef.",
           "file": "sounds_gemini/chef_greetMorning_32.wav",
           "mood": "talk",
-          "durationMs": 6730,
+          "tier": "standard"
+        },
+        {
+          "text": "صباح الخير والنشاط! نورت متجر معاذ، بشو نبدأ سلتك الصباحية، خلينا نرتبها على رواق.",
+          "file": "sounds_gemini/chef_greetMorning_47.wav",
+          "mood": "talk",
+          "durationMs": 7250,
           "tier": "standard"
         }
       ],
@@ -9414,7 +9426,13 @@
           "text": "مساء الخير والروقان! نورت متجر معاذ، شو نجهزلك الليلة، خبرني شو ببالك؟",
           "file": "sounds_gemini/chef_greetEvening_33.wav",
           "mood": "talk",
-          "durationMs": 5970,
+          "tier": "standard"
+        },
+        {
+          "text": "على عيني، مساء الخير والروقان! نورت متجر معاذ، شو نجهزلك الليلة — chef.",
+          "file": "sounds_gemini/chef_greetEvening_48.wav",
+          "mood": "talk",
+          "durationMs": 5610,
           "tier": "standard"
         }
       ],
@@ -9435,7 +9453,13 @@
           "text": "أهلاً بك يا غالي، يا مية هلا بعودتك يا غالي! نعيد نفس أغراضك ولا نختار شي جديد — chef.",
           "file": "sounds_gemini/chef_welcomeBack_34.wav",
           "mood": "talk",
-          "durationMs": 7930,
+          "tier": "standard"
+        },
+        {
+          "text": "يا مية هلا بعودتك يا غالي! نعيد نفس أغراضك ولا نختار شي جديد، خلينا نرتبها على رواق.",
+          "file": "sounds_gemini/chef_welcomeBack_49.wav",
+          "mood": "talk",
+          "durationMs": 6930,
           "tier": "standard"
         }
       ],
@@ -9456,7 +9480,13 @@
           "text": "أنا بخير والحمد لله، كيف بقدر أساعدك اليوم، وأنا جاهز أساعدك فوراً.",
           "file": "sounds_gemini/chef_chatGood_35.wav",
           "mood": "talk",
-          "durationMs": 5770,
+          "tier": "standard"
+        },
+        {
+          "text": "حياك الله، أنا بخير والحمد لله، كيف بقدر أساعدك اليوم — chef.",
+          "file": "sounds_gemini/chef_chatGood_50.wav",
+          "mood": "talk",
+          "durationMs": 4930,
           "tier": "standard"
         }
       ],
@@ -9477,7 +9507,13 @@
           "text": "تكرم عينك، العفو يا غالي، تكرم عينك ويسعدني دائماً أكون بخدمتك — chef.",
           "file": "sounds_gemini/chef_thanks_36.wav",
           "mood": "talk",
-          "durationMs": 7370,
+          "tier": "standard"
+        },
+        {
+          "text": "العفو يا غالي، تكرم عينك ويسعدني دائماً أكون بخدمتك، خلينا نرتبها على رواق.",
+          "file": "sounds_gemini/chef_thanks_51.wav",
+          "mood": "talk",
+          "durationMs": 6610,
           "tier": "standard"
         }
       ],
@@ -9498,7 +9534,13 @@
           "text": "أهلاً بك يا غالي، أنا جاهز أساعدك بأي طلب أو وصفة، وأنا جاهز أساعدك فوراً.",
           "file": "sounds_gemini/chef_touchHead_37.wav",
           "mood": "talk",
-          "durationMs": 6610,
+          "tier": "standard"
+        },
+        {
+          "text": "أهلاً بك يا غالي، أهلاً بك يا غالي، أنا جاهز أساعدك بأي طلب أو وصفة — chef.",
+          "file": "sounds_gemini/chef_touchHead_52.wav",
+          "mood": "talk",
+          "durationMs": 5730,
           "tier": "standard"
         }
       ],
@@ -9519,7 +9561,13 @@
           "text": "يا سلام عليك، تكرم عينك، قولي شو ناقصك من المتجر لنرتبه سوا — chef.",
           "file": "sounds_gemini/chef_touchBody_38.wav",
           "mood": "talk",
-          "durationMs": 5450,
+          "tier": "standard"
+        },
+        {
+          "text": "تكرم عينك، قولي شو ناقصك من المتجر لنرتبه سوا، شو حابب نعمل الآن؟",
+          "file": "sounds_gemini/chef_touchBody_53.wav",
+          "mood": "talk",
+          "durationMs": 5610,
           "tier": "standard"
         }
       ],
@@ -9535,6 +9583,13 @@
           "file": "sounds_gemini/chef_tip_24.wav",
           "mood": "talk",
           "tier": "standard"
+        },
+        {
+          "text": "تحديد الكمية المناسبة قبل إضافة الصنف للسلة بيخلي طلبك أرتب وأدق، وأنا جاهز أساعدك فوراً.",
+          "file": "sounds_gemini/chef_tip_39.wav",
+          "mood": "talk",
+          "durationMs": 8650,
+          "tier": "standard"
         }
       ],
       "challenge": [
@@ -9548,6 +9603,13 @@
           "text": "سؤال سريع: بتحب نبدأ بطبخة اليوم ولا بتشكيلة تسالي ومشروبات، خبرني شو ببالك؟",
           "file": "sounds_gemini/chef_challenge_25.wav",
           "mood": "challenge",
+          "tier": "standard"
+        },
+        {
+          "text": "أبشر يا غالي، سؤال سريع: بتحب نبدأ بطبخة اليوم ولا بتشكيلة تسالي ومشروبات — chef.",
+          "file": "sounds_gemini/chef_challenge_40.wav",
+          "mood": "challenge",
+          "durationMs": 7770,
           "tier": "standard"
         }
       ],
@@ -9563,6 +9625,13 @@
           "file": "sounds_gemini/chef_shopBridge_26.wav",
           "mood": "talk",
           "tier": "standard"
+        },
+        {
+          "text": "هي الأصناف المتوفرة حالياً في الفرع، حدد الكمية يلي بتناسبك، وأنا جاهز أساعدك فوراً.",
+          "file": "sounds_gemini/chef_shopBridge_41.wav",
+          "mood": "talk",
+          "durationMs": 7730,
+          "tier": "standard"
         }
       ],
       "added": [
@@ -9576,6 +9645,13 @@
           "text": "ممتاز، تمت إضافة الصنف إلى السلة بنجاح، نكمل، خبرني شو ببالك؟",
           "file": "sounds_gemini/chef_added_27.wav",
           "mood": "talk",
+          "tier": "standard"
+        },
+        {
+          "text": "نورتنا اليوم، ممتاز، تمت إضافة الصنف إلى السلة بنجاح، نكمل — chef.",
+          "file": "sounds_gemini/chef_added_42.wav",
+          "mood": "talk",
+          "durationMs": 5930,
           "tier": "standard"
         }
       ],
@@ -9591,6 +9667,13 @@
           "file": "sounds_gemini/chef_alternative_28.wav",
           "mood": "talk",
           "tier": "standard"
+        },
+        {
+          "text": "هاد الصنف خالص هلق، بس عرضتلك أقرب البدائل المتوفرة، خلينا نرتبها على رواق.",
+          "file": "sounds_gemini/chef_alternative_43.wav",
+          "mood": "talk",
+          "durationMs": 6410,
+          "tier": "standard"
         }
       ],
       "idleNudge": [
@@ -9605,6 +9688,13 @@
           "file": "sounds_gemini/chef_idleNudge_29.wav",
           "mood": "talk",
           "tier": "standard"
+        },
+        {
+          "text": "يا هلا فيك، محتار شو تاخد يا غالي؟ خبرني شو عبالك وأنا برتبلك السلة — chef.",
+          "file": "sounds_gemini/chef_idleNudge_44.wav",
+          "mood": "talk",
+          "durationMs": 6930,
+          "tier": "standard"
         }
       ],
       "farewell": [
@@ -9618,6 +9708,13 @@
           "text": "على عيني، الله يعطيك العافية، نورت متجر معاذ ودائماً بخدمتك — chef.",
           "file": "sounds_gemini/chef_farewell_30.wav",
           "mood": "talk",
+          "tier": "standard"
+        },
+        {
+          "text": "الله يعطيك العافية، نورت متجر معاذ ودائماً بخدمتك، خلينا نرتبها على رواق.",
+          "file": "sounds_gemini/chef_farewell_45.wav",
+          "mood": "talk",
+          "durationMs": 5970,
           "tier": "standard"
         }
       ]
